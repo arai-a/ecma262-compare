@@ -266,11 +266,19 @@
  {
   "base": "2fa3089c287f3d9f5184d8461de2e67b2c8b7e0c",
   "created_at": "2026-11-19T19:07:38Z",
-  "head": "71e6f6dcc9e8738aab935281b065b8da171dd604",
+  "head": "a5aa24c39f95e1ab0f3d43414d7428e8ea64b2b2",
   "login": "tc39",
   "number": 4091,
   "ref": "explain-notes",
   "revs": [
+   {
+    "adate": "2026-12-01T15:58:52-07:00",
+    "author": "Michael Ficarra",
+    "date": "2026-12-01T15:58:52-07:00",
+    "hash": "a5aa24c39f95e1ab0f3d43414d7428e8ea64b2b2",
+    "parents": "71e6f6dcc9e8738aab935281b065b8da171dd604",
+    "subject": "add cross-references"
+   },
    {
     "adate": "2026-11-19T14:13:51-07:00",
     "author": "Michael Ficarra",
@@ -297,7 +305,7 @@
    }
   ],
   "title": "Editorial: explain that notes are non-normative",
-  "updated_at": "2026-11-19T21:26:30Z"
+  "updated_at": "2026-12-01T23:02:00Z"
  },
  {
   "base": "b1eaed82fc5e8a511c5b2007f194b16c8f7e5ea6",
@@ -328,13 +336,37 @@
   "updated_at": "2026-11-19T18:17:18Z"
  },
  {
-  "base": "b1eaed82fc5e8a511c5b2007f194b16c8f7e5ea6",
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-11-18T13:29:39Z",
-  "head": "53a3ea3550c7e61a61a3ce0a99aee98b952406f8",
+  "head": "072750e0adb790efbf5c743b344d8099dc6bf71b",
   "login": "eemeli",
   "number": 4088,
   "ref": "import-text",
   "revs": [
+   {
+    "adate": "2026-12-01T21:35:06+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-01T21:35:06+02:00",
+    "hash": "072750e0adb790efbf5c743b344d8099dc6bf71b",
+    "parents": "a288a06424e1437b4f1b9e189dc051127cfde848",
+    "subject": "Fix CreateTextModule return type"
+   },
+   {
+    "adate": "2026-12-01T17:35:15+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-01T17:35:15+02:00",
+    "hash": "a288a06424e1437b4f1b9e189dc051127cfde848",
+    "parents": "eb1d12a1db47993b9e80d5b395497ed6344fb34e",
+    "subject": "Update note on HostLoadImportedModule"
+   },
+   {
+    "adate": "2026-12-01T16:57:03+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-01T16:57:03+02:00",
+    "hash": "eb1d12a1db47993b9e80d5b395497ed6344fb34e",
+    "parents": "53a3ea3550c7e61a61a3ce0a99aee98b952406f8 7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Merge branch 'main' into import-text"
+   },
    {
     "adate": "2026-11-19T21:58:58+02:00",
     "author": "Eemeli Aro",
@@ -353,16 +385,32 @@
    }
   ],
   "title": "Normative: Add text modules",
-  "updated_at": "2026-11-19T20:25:00Z"
+  "updated_at": "2026-12-01T20:11:53Z"
  },
  {
-  "base": "b1eaed82fc5e8a511c5b2007f194b16c8f7e5ea6",
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-11-18T13:10:11Z",
-  "head": "abea46f4b3a2ef76982a8cda76ce8a6926acdcb7",
+  "head": "4c37658a8a1cc5321e8a406ee2248a1af08a2537",
   "login": "eemeli",
   "number": 4087,
   "ref": "substr",
   "revs": [
+   {
+    "adate": "2026-12-01T18:51:49+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-01T18:51:49+02:00",
+    "hash": "4c37658a8a1cc5321e8a406ee2248a1af08a2537",
+    "parents": "af2eb140265fa756f755d8bad6575b420858ab96",
+    "subject": "Mark String.prototype.substr as legacy"
+   },
+   {
+    "adate": "2026-12-01T18:46:05+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-01T18:46:05+02:00",
+    "hash": "af2eb140265fa756f755d8bad6575b420858ab96",
+    "parents": "abea46f4b3a2ef76982a8cda76ce8a6926acdcb7 7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Merge branch 'main' into substr"
+   },
    {
     "adate": "2026-11-18T14:44:33+02:00",
     "author": "Eemeli Aro",
@@ -373,7 +421,7 @@
    }
   ],
   "title": "Normative: Un-Annex-B String.prototype.substr",
-  "updated_at": "2026-11-18T19:24:01Z"
+  "updated_at": "2026-12-01T20:13:33Z"
  },
  {
   "base": "b1eaed82fc5e8a511c5b2007f194b16c8f7e5ea6",
