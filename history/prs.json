@@ -1,6 +1,142 @@
 [
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-03T00:50:52Z",
+  "head": "44cdf86df589e2b77b9af78fa5efaeb98b88bd53",
+  "login": "gibson042",
+  "number": 4114,
+  "ref": "2026-12-refactor-arraybindingpattern",
+  "revs": [
+   {
+    "adate": "2026-12-02T18:55:26-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T19:46:34-05:00",
+    "hash": "44cdf86df589e2b77b9af78fa5efaeb98b88bd53",
+    "parents": "46e5abd84e0386d12cb67c9e41fbd27dedf014e5",
+    "subject": "Editorial: Split ArrayBindingPattern into semantically consistent alternatives"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T19:18:14-05:00",
+    "hash": "46e5abd84e0386d12cb67c9e41fbd27dedf014e5",
+    "parents": "9fc1787e7b12c8fc4cf7bd0d3c06fa888cf44438",
+    "subject": "Editorial: Define results for IteratorBindingInitialization of an isolated BindingIdentifier in one place"
+   },
+   {
+    "adate": "2026-12-02T18:55:26-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T19:18:13-05:00",
+    "hash": "9fc1787e7b12c8fc4cf7bd0d3c06fa888cf44438",
+    "parents": "d8afac7671ccfde4b403d6aef5d972321804da92",
+    "subject": "Editorial: Consolidate ArrayBindingPattern cases in BoundNames and ContainsExpression"
+   },
+   {
+    "adate": "2026-12-02T18:55:26-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T19:16:59-05:00",
+    "hash": "d8afac7671ccfde4b403d6aef5d972321804da92",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: Consolidate ArrayBindingPattern cases in IteratorBindingInitialization"
+   }
+  ],
+  "title": "Consolidate ArrayBindingPattern cases in referencing SDOs",
+  "updated_at": "2026-12-03T00:56:23Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-02T21:15:46Z",
+  "head": "991c27e945575452002c0bf8c2e2dc04573e7ce7",
+  "login": "gibson042",
+  "number": 4113,
+  "ref": "2026-12-catch-parameter-shadowing",
+  "revs": [
+   {
+    "adate": "2026-12-02T16:14:42-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T16:14:42-05:00",
+    "hash": "991c27e945575452002c0bf8c2e2dc04573e7ce7",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: Tweak the wording for VariableStatements in Catch Blocks"
+   }
+  ],
+  "title": "Editorial: Tweak the wording for VariableStatements in Catch Blocks",
+  "updated_at": "2026-12-02T21:21:04Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-02T21:06:50Z",
+  "head": "b5d9a2dbad00371251e946718d2bfbc9b5d3ac5c",
+  "login": "gibson042",
+  "number": 4112,
+  "ref": "2026-11-simplify-issimpleparameterlist",
+  "revs": [
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T16:23:40-05:00",
+    "hash": "b5d9a2dbad00371251e946718d2bfbc9b5d3ac5c",
+    "parents": "c75d59732d7f1d4993f14abc016208564bc0f1a9",
+    "subject": "Editorial: Condense a multi-line IsSimpleParameterList case LHS"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T16:23:39-05:00",
+    "hash": "c75d59732d7f1d4993f14abc016208564bc0f1a9",
+    "parents": "4c1408253d918d06f407368b9643400351ecd3ff",
+    "subject": "Editorial: Order IsSimpleParameterList cases from the outside in"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T16:22:14-05:00",
+    "hash": "4c1408253d918d06f407368b9643400351ecd3ff",
+    "parents": "a8eb842570da9e1d715569e73c356fa634b9bd84",
+    "subject": "Editorial: Combine adjacent IsSimpleParameterList cases that return false"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T14:38:40-05:00",
+    "hash": "a8eb842570da9e1d715569e73c356fa634b9bd84",
+    "parents": "a2681330689c5bccf8191387f064eb81c106e586",
+    "subject": "Editorial: Define results for IsSimpleParameterList of an isolated BindingIdentifier in one place"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-02T14:37:16-05:00",
+    "hash": "a2681330689c5bccf8191387f064eb81c106e586",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: Remove from IsSimpleParameterList a case already covered by chain production semantics"
+   }
+  ],
+  "title": "Editorial: Simplify IsSimpleParameterList",
+  "updated_at": "2026-12-02T21:24:22Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-02T20:47:12Z",
+  "head": "8e35eb7eaa4d170808c1d6cb951c84d657bd7f09",
+  "login": "tc39",
+  "number": 4111,
+  "ref": "regex-bug",
+  "revs": [
+   {
+    "adate": "2026-12-02T12:46:23-08:00",
+    "author": "Jordan Harband",
+    "date": "2026-12-02T12:46:23-08:00",
+    "hash": "8e35eb7eaa4d170808c1d6cb951c84d657bd7f09",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Normative: in `fullUnicode` mode, if `lastIndex` falls mid-surrogate, grab the pair"
+   }
+  ],
+  "title": "Normative: in `fullUnicode` mode, if `lastIndex` falls mid-surrogate, grab the pair",
+  "updated_at": "2026-12-02T20:52:11Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-11-28T17:09:31Z",
   "head": "f74027f495d686cea927f89bfaad4e9ad306bd4c",
   "login": "gibson042",
