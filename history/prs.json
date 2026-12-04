@@ -1,12 +1,48 @@
 [
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-03T10:05:00Z",
+  "head": "12346fabf6c27815c45fc0929ce7aa9796fae255",
+  "login": "eemeli",
+  "number": 4116,
+  "ref": "legacy-substring",
+  "revs": [
+   {
+    "adate": "2026-12-03T12:00:41+02:00",
+    "author": "Eemeli Aro",
+    "date": "2026-12-03T12:00:41+02:00",
+    "hash": "12346fabf6c27815c45fc0929ce7aa9796fae255",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Mark String.prototype.substring as legacy"
+   }
+  ],
+  "title": "Normative: Mark String.prototype.substring as legacy",
+  "updated_at": "2026-12-03T23:35:41Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-03T00:50:52Z",
-  "head": "44cdf86df589e2b77b9af78fa5efaeb98b88bd53",
+  "head": "490ead22f4fb94e20b6013607e4e45164d846e23",
   "login": "gibson042",
   "number": 4114,
   "ref": "2026-12-refactor-arraybindingpattern",
   "revs": [
+   {
+    "adate": "2026-12-03T15:22:25-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T15:22:25-05:00",
+    "hash": "490ead22f4fb94e20b6013607e4e45164d846e23",
+    "parents": "7d09dc9a670a32192ffee9e00a6310dbd4011fa9",
+    "subject": "Editorial: Split ArrayAssignmentPattern into semantically consistent alternatives"
+   },
+   {
+    "adate": "2026-12-03T10:59:35-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T10:59:35-05:00",
+    "hash": "7d09dc9a670a32192ffee9e00a6310dbd4011fa9",
+    "parents": "44cdf86df589e2b77b9af78fa5efaeb98b88bd53",
+    "subject": "fixup! Editorial: Consolidate ArrayBindingPattern cases in BoundNames and ContainsExpression"
+   },
    {
     "adate": "2026-12-02T18:55:26-05:00",
     "author": "Richard Gibson",
@@ -40,8 +76,8 @@
     "subject": "Editorial: Consolidate ArrayBindingPattern cases in IteratorBindingInitialization"
    }
   ],
-  "title": "Consolidate ArrayBindingPattern cases in referencing SDOs",
-  "updated_at": "2026-12-03T00:56:23Z"
+  "title": "Consolidate ArrayAssignmentPattern and ArrayBindingPattern cases in referencing SDOs",
+  "updated_at": "2026-12-03T21:11:26Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -66,11 +102,43 @@
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-02T21:06:50Z",
-  "head": "b5d9a2dbad00371251e946718d2bfbc9b5d3ac5c",
+  "head": "36f42f4dae4f5a769c916b5a49852a3d47f94960",
   "login": "gibson042",
   "number": 4112,
   "ref": "2026-11-simplify-issimpleparameterlist",
   "revs": [
+   {
+    "adate": "2026-12-03T15:39:59-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T15:49:21-05:00",
+    "hash": "36f42f4dae4f5a769c916b5a49852a3d47f94960",
+    "parents": "4e30683bd38cd90ab8ba7ad5f1975012c4a4c715",
+    "subject": "Editorial: Simplify HasInitializer"
+   },
+   {
+    "adate": "2026-12-03T15:39:59-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T15:48:57-05:00",
+    "hash": "4e30683bd38cd90ab8ba7ad5f1975012c4a4c715",
+    "parents": "fa74c576b65b2f1e36263b431cb8c88ca02f70c4",
+    "subject": "Editorial: Simplify ContainsExpression even more"
+   },
+   {
+    "adate": "2026-12-03T15:39:59-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T15:44:38-05:00",
+    "hash": "fa74c576b65b2f1e36263b431cb8c88ca02f70c4",
+    "parents": "75b3e0a4e123bc6315f13c3ad6648287547563e9",
+    "subject": "Editorial: Further simplify ContainsExpression"
+   },
+   {
+    "adate": "2026-12-03T15:39:59-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-03T15:39:59-05:00",
+    "hash": "75b3e0a4e123bc6315f13c3ad6648287547563e9",
+    "parents": "b5d9a2dbad00371251e946718d2bfbc9b5d3ac5c",
+    "subject": "Editorial: Simplify ContainsExpression"
+   },
    {
     "adate": "2026-12-02T14:29:11-05:00",
     "author": "Richard Gibson",
@@ -112,8 +180,8 @@
     "subject": "Editorial: Remove from IsSimpleParameterList a case already covered by chain production semantics"
    }
   ],
-  "title": "Editorial: Simplify IsSimpleParameterList",
-  "updated_at": "2026-12-02T21:24:22Z"
+  "title": "Editorial: Simplify IsSimpleParameterList, ContainsExpression, and HasInitializer",
+  "updated_at": "2026-12-03T20:50:10Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
