@@ -1,6 +1,26 @@
 [
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-10T20:57:03Z",
+  "head": "2cfaff3e37965011109657c7ed32757812b71a39",
+  "login": "bakkot",
+  "number": 4121,
+  "ref": "fix-p",
+  "revs": [
+   {
+    "adate": "2026-10-25T17:37:22+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-10T12:49:33-08:00",
+    "hash": "2cfaff3e37965011109657c7ed32757812b71a39",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Normative: fold lone General_Category escapes"
+   }
+  ],
+  "title": "Normative: case-fold lone general-category escapes before set operations",
+  "updated_at": "2026-12-10T21:55:29Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-09T11:11:49Z",
   "head": "ae41fd042e56a788b93f4f0ab6ea24b84526dfb4",
   "login": "nicolo-ribaudo",
@@ -42,11 +62,27 @@
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-03T00:50:52Z",
-  "head": "490ead22f4fb94e20b6013607e4e45164d846e23",
+  "head": "bc35040913d92a1b05849974841ad4ee222aad6e",
   "login": "gibson042",
   "number": 4114,
   "ref": "2026-12-refactor-arraybindingpattern",
   "revs": [
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-10T13:55:15-05:00",
+    "hash": "bc35040913d92a1b05849974841ad4ee222aad6e",
+    "parents": "2df3708b8223e437dec610e38c5319f2244f8293",
+    "subject": "Editorial: Separate Array{Assignment,Binding}Pattern cases so RHS nonterminal references are always applicable"
+   },
+   {
+    "adate": "2026-12-10T13:27:32-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-10T13:27:32-05:00",
+    "hash": "2df3708b8223e437dec610e38c5319f2244f8293",
+    "parents": "490ead22f4fb94e20b6013607e4e45164d846e23",
+    "subject": "fixup! Editorial: Split ArrayAssignmentPattern into semantically consistent alternatives"
+   },
    {
     "adate": "2026-12-03T15:22:25-05:00",
     "author": "Richard Gibson",
@@ -96,8 +132,8 @@
     "subject": "Editorial: Consolidate ArrayBindingPattern cases in IteratorBindingInitialization"
    }
   ],
-  "title": "Consolidate ArrayAssignmentPattern and ArrayBindingPattern cases in referencing SDOs",
-  "updated_at": "2026-12-03T21:11:26Z"
+  "title": "Split ArrayAssignmentPattern and ArrayBindingPattern into semantically consistent alternatives",
+  "updated_at": "2026-12-10T19:38:21Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -122,11 +158,35 @@
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-02T21:06:50Z",
-  "head": "36f42f4dae4f5a769c916b5a49852a3d47f94960",
+  "head": "22227f92eb2aec60b467bddf7a4d295d373182cf",
   "login": "gibson042",
   "number": 4112,
   "ref": "2026-11-simplify-issimpleparameterlist",
   "revs": [
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-10T12:44:57-05:00",
+    "hash": "22227f92eb2aec60b467bddf7a4d295d373182cf",
+    "parents": "db7e2c7d6edc1a4f928cb30fb99d65991108541f",
+    "subject": "Editorial: Separate ContainsExpression cases so RHS nonterminal references are always applicable"
+   },
+   {
+    "adate": "2026-12-02T14:29:11-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-10T12:41:33-05:00",
+    "hash": "db7e2c7d6edc1a4f928cb30fb99d65991108541f",
+    "parents": "d84cb5bd62d025c6f6919980e30a4b6d007d6393",
+    "subject": "Editorial: Order HasInitializer cases from the outside in"
+   },
+   {
+    "adate": "2026-12-10T12:39:47-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-10T12:39:47-05:00",
+    "hash": "d84cb5bd62d025c6f6919980e30a4b6d007d6393",
+    "parents": "36f42f4dae4f5a769c916b5a49852a3d47f94960",
+    "subject": "fixup! Editorial: Simplify HasInitializer"
+   },
    {
     "adate": "2026-12-03T15:39:59-05:00",
     "author": "Richard Gibson",
@@ -201,7 +261,7 @@
    }
   ],
   "title": "Editorial: Simplify IsSimpleParameterList, ContainsExpression, and HasInitializer",
-  "updated_at": "2026-12-03T20:50:10Z"
+  "updated_at": "2026-12-10T17:48:39Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
