@@ -1,6 +1,46 @@
 [
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-12T06:19:07Z",
+  "head": "9370b9586b6030438c2cacb707b650b69a035d3b",
+  "login": "JinDX",
+  "number": 4123,
+  "ref": "editorial/date-tojson-toisostring-note-refresh-20261122",
+  "revs": [
+   {
+    "adate": "2026-11-22T10:32:36+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-11-22T10:32:36+08:00",
+    "hash": "9370b9586b6030438c2cacb707b650b69a035d3b",
+    "parents": "74c33d406ec1763ca9ee5ad9165571661649d6e6",
+    "subject": "Editorial: Qualify the Date.prototype.toJSON note about toISOString"
+   }
+  ],
+  "title": "Editorial: Qualify the Date.prototype.toJSON note about toISOString",
+  "updated_at": "2026-12-12T06:19:07Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-12T06:18:46Z",
+  "head": "a08bec1ab0f4ca16536219a51806b9e8432de9ec",
+  "login": "JinDX",
+  "number": 4122,
+  "ref": "editorial/encode-for-regexp-escape-description-refresh-20261122",
+  "revs": [
+   {
+    "adate": "2026-11-22T10:31:29+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-11-22T10:31:29+08:00",
+    "hash": "a08bec1ab0f4ca16536219a51806b9e8432de9ec",
+    "parents": "74c33d406ec1763ca9ee5ad9165571661649d6e6",
+    "subject": "Editorial: Correct the description of EncodeForRegExpEscape"
+   }
+  ],
+  "title": "Editorial: Correct the description of EncodeForRegExpEscape",
+  "updated_at": "2026-12-12T06:18:46Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-10T20:57:03Z",
   "head": "2cfaff3e37965011109657c7ed32757812b71a39",
   "login": "bakkot",
