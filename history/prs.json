@@ -1,6 +1,94 @@
 [
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-14T23:34:08Z",
+  "head": "70a298e95dac717b5bccdd5a8f9f909ec2cbea89",
+  "login": "bakkot",
+  "number": 4128,
+  "ref": "simplify-boundnames",
+  "revs": [
+   {
+    "adate": "2026-12-14T14:42:50-08:00",
+    "author": "Kevin Gibbons",
+    "date": "2026-12-14T15:28:24-08:00",
+    "hash": "70a298e95dac717b5bccdd5a8f9f909ec2cbea89",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: remove useless \"*default*\" handling in BoundNames"
+   }
+  ],
+  "title": "Editorial: remove useless \"*default*\" handling in BoundNames",
+  "updated_at": "2026-12-15T00:26:22Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-14T23:24:40Z",
+  "head": "d67733f081bfdaa52b84e9f27d31ca48c30995ab",
+  "login": "bakkot",
+  "number": 4127,
+  "ref": "no-chain-sdos",
+  "revs": [
+   {
+    "adate": "2026-12-14T15:14:12-08:00",
+    "author": "Kevin Gibbons",
+    "date": "2026-12-14T15:14:12-08:00",
+    "hash": "d67733f081bfdaa52b84e9f27d31ca48c30995ab",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: remove SDO cases covered by chain production rule"
+   }
+  ],
+  "title": "Editorial: remove SDO cases covered by chain production rule",
+  "updated_at": "2026-12-14T23:29:18Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-14T22:33:44Z",
+  "head": "c3190bc279ab1e43318dd7473dc0a0fcfcdc107a",
+  "login": "bakkot",
+  "number": 4126,
+  "ref": "export-entries-early-errors",
+  "revs": [
+   {
+    "adate": "2026-12-14T15:28:12-08:00",
+    "author": "Kevin Gibbons",
+    "date": "2026-12-14T15:28:12-08:00",
+    "hash": "c3190bc279ab1e43318dd7473dc0a0fcfcdc107a",
+    "parents": "c0bc1fcb6ed01b5c2b3a76f786b87b722fd9cef4",
+    "subject": "fixup! assert non-null"
+   },
+   {
+    "adate": "2026-12-14T14:05:34-08:00",
+    "author": "Kevin Gibbons",
+    "date": "2026-12-14T14:19:21-08:00",
+    "hash": "c0bc1fcb6ed01b5c2b3a76f786b87b722fd9cef4",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: compute ExportedNames and ExportedBindings from ExportEntries"
+   }
+  ],
+  "title": "Editorial: compute ExportedNames and ExportedBindings from ExportEntries",
+  "updated_at": "2026-12-14T23:28:17Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "created_at": "2026-12-14T18:14:44Z",
+  "head": "d8740a3588b689d4935eec05ada070c0b10dd354",
+  "login": "nicolo-ribaudo",
+  "number": 4125,
+  "ref": "editorial-simplify-AsyncGeneratorCompleteStep",
+  "revs": [
+   {
+    "adate": "2026-12-14T18:33:59+01:00",
+    "author": "Nicol\u00f2 Ribaudo",
+    "date": "2026-12-14T18:38:07+01:00",
+    "hash": "d8740a3588b689d4935eec05ada070c0b10dd354",
+    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+    "subject": "Editorial: Remove realm juggling from AsyncGeneratorCompleteStep"
+   }
+  ],
+  "title": "Editorial: Remove realm juggling from AsyncGeneratorCompleteStep",
+  "updated_at": "2026-12-14T21:43:42Z"
+ },
+ {
+  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-12T20:05:51Z",
   "head": "6039fcc20c8fb269b57d1c45cb85a7eaab81725c",
   "login": "gibson042",
