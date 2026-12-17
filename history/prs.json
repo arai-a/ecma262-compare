@@ -1,67 +1,619 @@
 [
  {
-  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-  "created_at": "2026-12-16T01:04:26Z",
-  "head": "2daf5344169694f49e15d03cb1d1e3162efac54d",
-  "login": "JinDX",
-  "number": 4131,
-  "ref": "editorial/constructor-method-note-20261215",
+  "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
+  "created_at": "2026-12-17T20:34:58Z",
+  "head": "6aea06684f606cd766a44f02b4da4d7c3ed51163",
+  "login": "ptomato",
+  "number": 4135,
+  "ref": "temporal-stage-4-round-3",
   "revs": [
    {
-    "adate": "2026-12-17T11:56:13+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-17T11:56:13+08:00",
-    "hash": "2daf5344169694f49e15d03cb1d1e3162efac54d",
-    "parents": "782692298dfac71d9235c517b9278fd4a2a93b7f 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-    "subject": "Merge branch 'main' into editorial/constructor-method-note-20261215"
+    "adate": "2026-12-17T13:41:52-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:41:52-07:00",
+    "hash": "6aea06684f606cd766a44f02b4da4d7c3ed51163",
+    "parents": "e5866e39af7a1b4ee497541285c291bfd1d16c97",
+    "subject": "Update ESMeta error list"
    },
    {
-    "adate": "2026-12-17T09:13:33+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-17T09:13:33+08:00",
-    "hash": "782692298dfac71d9235c517b9278fd4a2a93b7f",
-    "parents": "1d6d9f4c72c28c251aa6eeb95ba5dbf31486d0e9",
-    "subject": "Editorial: Simplify the note about constructor methods"
+    "adate": "2026-10-23T15:53:38-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:27-07:00",
+    "hash": "e5866e39af7a1b4ee497541285c291bfd1d16c97",
+    "parents": "6ff25d943188c67c08fadd74ab977b09c4f7b75e",
+    "subject": "(fixup) Misc prose tweaks"
    },
    {
-    "adate": "2026-12-15T20:16:36+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-15T20:16:36+08:00",
-    "hash": "1d6d9f4c72c28c251aa6eeb95ba5dbf31486d0e9",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Editorial: Qualify the note about constructor methods"
+    "adate": "2026-10-23T13:33:57-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:27-07:00",
+    "hash": "6ff25d943188c67c08fadd74ab977b09c4f7b75e",
+    "parents": "eebdcb03aec0fafece1534232f7b2d34dec96702",
+    "subject": "(fixup) Misc typos and textual mistakes"
+   },
+   {
+    "adate": "2026-12-17T12:38:38-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "eebdcb03aec0fafece1534232f7b2d34dec96702",
+    "parents": "cff5aa3bccad1c46503d2917006c1eebede44a35",
+    "subject": "(optional) Duplicate CalendarISOToDate and ISODateToFields operations for YearMonth paths"
+   },
+   {
+    "adate": "2026-12-16T15:50:34+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "cff5aa3bccad1c46503d2917006c1eebede44a35",
+    "parents": "3c23c796f50298be73354dc2054c1e0dcc2d575e",
+    "subject": "(optional) Add range checks to BalanceISODateTime"
+   },
+   {
+    "adate": "2026-12-16T01:24:51+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "3c23c796f50298be73354dc2054c1e0dcc2d575e",
+    "parents": "11f1dbd2e5af8553f06efce6607b2f4624304c66",
+    "subject": "(fixup) Add range checks to callers of GetPossibleEpochNanoseconds"
+   },
+   {
+    "adate": "2026-12-16T01:03:29+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "11f1dbd2e5af8553f06efce6607b2f4624304c66",
+    "parents": "5de40563d570fc389b0d441f192e09b17d49d3a0",
+    "subject": "(fixup) Add range check to end date in NudgeToZonedTime"
+   },
+   {
+    "adate": "2026-12-15T22:03:45+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "5de40563d570fc389b0d441f192e09b17d49d3a0",
+    "parents": "3858d064272ddb93055a6884f2811e42f52fdf0f",
+    "subject": "(fixup) Move range check into RoundISODateTime"
+   },
+   {
+    "adate": "2026-12-15T02:37:50+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "3858d064272ddb93055a6884f2811e42f52fdf0f",
+    "parents": "43593d0361a7920fef31213537508f88f5ac9a2b",
+    "subject": "(fixup) Prove that CalendarDateUntil takes two in-range ISO Date Records"
+   },
+   {
+    "adate": "2026-12-12T03:19:55+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "43593d0361a7920fef31213537508f88f5ac9a2b",
+    "parents": "812ba20d225bdb6b6934b3676e9156c67bc2d9b6",
+    "subject": "(fixup) Correct types of GetNamedTimeZoneEpochNanoseconds"
+   },
+   {
+    "adate": "2026-12-12T02:45:06+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "812ba20d225bdb6b6934b3676e9156c67bc2d9b6",
+    "parents": "04447515863a0fe6ab6af7159c7995a35c80c352",
+    "subject": "(fixup) Use noon for PlainDate time-of-day when the result isn't observable"
+   },
+   {
+    "adate": "2026-12-12T02:37:05+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "04447515863a0fe6ab6af7159c7995a35c80c352",
+    "parents": "c2427b258d111ee0407966f3254bbf3ef606e4c1",
+    "subject": "(fixup) Narrow return type of TimeValueToISODateTimeRecord"
+   },
+   {
+    "adate": "2026-12-08T02:01:09+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "c2427b258d111ee0407966f3254bbf3ef606e4c1",
+    "parents": "4b52f6ee65e3a5a5f0261c3a4a734cfdd5d184e5",
+    "subject": "(fixup) Distinguish different ranges of ISO Date and Date-Time Records"
+   },
+   {
+    "adate": "2026-12-10T23:41:51+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "4b52f6ee65e3a5a5f0261c3a4a734cfdd5d184e5",
+    "parents": "2d394d9e84c44c009b1aabeab5b8589c3a5cc5cb",
+    "subject": "(fixup) Avoid hitting assertions in DisambiguatePossibleEpochNanoseconds"
+   },
+   {
+    "adate": "2026-11-30T17:59:56+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "2d394d9e84c44c009b1aabeab5b8589c3a5cc5cb",
+    "parents": "d40150b371e1441190f0be0fab28ba6969396076",
+    "subject": "(optional) Use ParseTimeZoneOffsetString in ParseISODateTime"
+   },
+   {
+    "adate": "2026-11-27T19:20:39+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "d40150b371e1441190f0be0fab28ba6969396076",
+    "parents": "43406bc6b9eaef77dbd04ca4f6e8e6d60f5a8bfe",
+    "subject": "(optional) Move RFC 9557/ISO 8601 Early Errors into SDO"
+   },
+   {
+    "adate": "2026-11-27T19:09:53+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "43406bc6b9eaef77dbd04ca4f6e8e6d60f5a8bfe",
+    "parents": "7952d62b0a770b6145252dfbd1956f5788691cd5",
+    "subject": "(optional) Rename some Static Semantics to Runtime Semantics"
+   },
+   {
+    "adate": "2026-11-27T19:10:31+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "7952d62b0a770b6145252dfbd1956f5788691cd5",
+    "parents": "4849a7cec7b11048d3abcbe838c96e969308c6b4",
+    "subject": "(fixup) Introduce ParseISODateTime SDO"
+   },
+   {
+    "adate": "2026-11-19T14:37:11+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "4849a7cec7b11048d3abcbe838c96e969308c6b4",
+    "parents": "94534074e9827cc8e51ea1a3c14d97c32c9b9df8",
+    "subject": "(fixup) Convert ParseTemporalDurationString to SDO"
+   },
+   {
+    "adate": "2026-11-25T23:48:10+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "94534074e9827cc8e51ea1a3c14d97c32c9b9df8",
+    "parents": "c1250a44cce96e1a7f59e6f273a96a0b7a66b26f",
+    "subject": "(fixup) Correct return type of SystemUTCEpochMilliseconds"
+   },
+   {
+    "adate": "2026-11-25T20:10:08+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "c1250a44cce96e1a7f59e6f273a96a0b7a66b26f",
+    "parents": "a5c6ee3ccfe69ab38df36218a41f2c0a01b05879",
+    "subject": "(fixup) Introduce local-offset epoch nanoseconds count"
+   },
+   {
+    "adate": "2026-11-26T18:52:14+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "a5c6ee3ccfe69ab38df36218a41f2c0a01b05879",
+    "parents": "b8579fc147d790997cfb7152278681cef53becdf",
+    "subject": "(fixup) Refactor ISODateWithinLimits and ISODateTimeWithinLimits"
+   },
+   {
+    "adate": "2026-11-21T00:11:42+01:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "b8579fc147d790997cfb7152278681cef53becdf",
+    "parents": "eeb15fabcc55ff75fb6e25e87df47eeb723d59c9",
+    "subject": "(fixup) Update definitions of CalendarMergeFields, CalendarFieldKeysToIgnore, and NonISOFieldKeysToIgnore"
+   },
+   {
+    "adate": "2026-11-17T01:59:31-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "eeb15fabcc55ff75fb6e25e87df47eeb723d59c9",
+    "parents": "24b8bdfe7a8a35cc412944cf554e425b8aebcf75",
+    "subject": "(fixup) Move one usage of TimeDurationFromEpochNanosecondsDifference"
+   },
+   {
+    "adate": "2026-11-06T18:49:39-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "24b8bdfe7a8a35cc412944cf554e425b8aebcf75",
+    "parents": "75fabe4299976cc2871ab570e7f0ab760747fa53",
+    "subject": "(fixup) Combine AddEpochNanoseconds and AddTimeDurationToEpochNanoseconds"
+   },
+   {
+    "adate": "2026-11-12T17:55:03-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "75fabe4299976cc2871ab570e7f0ab760747fa53",
+    "parents": "e208593b8212899d3166940859d6febfc5c7766e",
+    "subject": "(fixup) Add assertion clarifying year parse status in MM-DD format"
+   },
+   {
+    "adate": "2026-11-12T17:52:14-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "e208593b8212899d3166940859d6febfc5c7766e",
+    "parents": "9611bb660d5b137258313f0bbba475d9c97855ba",
+    "subject": "(fixup) Delete notes about 402 extending prototypes"
+   },
+   {
+    "adate": "2026-11-09T18:45:05-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "9611bb660d5b137258313f0bbba475d9c97855ba",
+    "parents": "8dbb4f829f0e5ac54a4bb5febfd0352db163bd4a",
+    "subject": "(fixup) Remove unreachable conditions in CalendarFieldKeysToIgnore"
+   },
+   {
+    "adate": "2026-11-09T18:07:10-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "8dbb4f829f0e5ac54a4bb5febfd0352db163bd4a",
+    "parents": "f1b5cef503fcb2b802a6dc22bb80fcd0160014f8",
+    "subject": "(fixup) Remove infallibility assertion from AddZonedDateTime"
+   },
+   {
+    "adate": "2026-11-09T17:56:32-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "f1b5cef503fcb2b802a6dc22bb80fcd0160014f8",
+    "parents": "de6912ca391eb1d18cc14f6beda7e391c9432e05",
+    "subject": "(fixup) Move ParseTimeZoneOffsetString into grammar.emu"
+   },
+   {
+    "adate": "2026-11-06T19:56:21-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "de6912ca391eb1d18cc14f6beda7e391c9432e05",
+    "parents": "170b44d2cd774d2486514058ef1f964c1222d520",
+    "subject": "(fixup) Factor TimeMaybeWithOffset into separate production"
+   },
+   {
+    "adate": "2026-11-05T19:30:23-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "170b44d2cd774d2486514058ef1f964c1222d520",
+    "parents": "cf9a4067b6bbb6f5494b9ed941a65f18a08b0672",
+    "subject": "(fixup) Tighten type of fallback parameter to GetTemporalOffsetOption"
+   },
+   {
+    "adate": "2026-11-05T18:29:07-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "cf9a4067b6bbb6f5494b9ed941a65f18a08b0672",
+    "parents": "1fee4198a4d8348834b31caaa60d4bdb1d65f5ba",
+    "subject": "(fixup) Mark ECMA-402-overridden operations as such"
+   },
+   {
+    "adate": "2026-11-05T15:47:45-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "1fee4198a4d8348834b31caaa60d4bdb1d65f5ba",
+    "parents": "2a0f4017089b1311a85b0e8c8f7f097205cec292",
+    "subject": "(fixup) Add NOTE about why ASCII-uppercase is included"
+   },
+   {
+    "adate": "2026-11-03T13:00:50-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "2a0f4017089b1311a85b0e8c8f7f097205cec292",
+    "parents": "df8efd19f6b1b5529e1a8bd197624e53e6a2cea4",
+    "subject": "(fixup) Clarify that CalendarExtraFields must return new keys"
+   },
+   {
+    "adate": "2026-11-03T12:52:45-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "df8efd19f6b1b5529e1a8bd197624e53e6a2cea4",
+    "parents": "d8b5b9f66409bc8fd9b8f2ad4f327a51c6c534a5",
+    "subject": "(fixup) Inline EpochDaysToEpochMilliseconds"
+   },
+   {
+    "adate": "2026-11-02T14:46:48-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "d8b5b9f66409bc8fd9b8f2ad4f327a51c6c534a5",
+    "parents": "655c985eb8dc355099f7934c0047f8dc06ecc403",
+    "subject": "(fixup) Limit remainder() to positive divisors"
+   },
+   {
+    "adate": "2026-10-29T10:03:23-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "655c985eb8dc355099f7934c0047f8dc06ecc403",
+    "parents": "f1a8e01cb6431277fc35f05309c42167b3e06463",
+    "subject": "(fixup) Add Type column to internal slots tables"
+   },
+   {
+    "adate": "2026-10-28T15:52:18-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "f1a8e01cb6431277fc35f05309c42167b3e06463",
+    "parents": "a75f79bab3367c4edeba5b32168ba38d0167f55c",
+    "subject": "(fixup) Relax types of CreateISODateRecord and CreateTimeRecord"
+   },
+   {
+    "adate": "2026-10-28T11:34:36-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "a75f79bab3367c4edeba5b32168ba38d0167f55c",
+    "parents": "a10cc91dce320df73d0a8fbb34855a2f36602185",
+    "subject": "(fixup) Introduce \"UTC nanoseconds offset\" definition"
+   },
+   {
+    "adate": "2026-10-28T11:28:17-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "a10cc91dce320df73d0a8fbb34855a2f36602185",
+    "parents": "a3671b829caa6a61b0c12595ddbea75324942be5",
+    "subject": "(fixup) Add dfn for offset time zone identifier"
+   },
+   {
+    "adate": "2026-10-28T11:09:20-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:26-07:00",
+    "hash": "a3671b829caa6a61b0c12595ddbea75324942be5",
+    "parents": "8fbf051d4e8b888102897f94fc50513ed0abdcec",
+    "subject": "(fixup) Regularize links from time zone identifiers to grammar"
+   },
+   {
+    "adate": "2026-10-28T11:03:13-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "8fbf051d4e8b888102897f94fc50513ed0abdcec",
+    "parents": "c067ca5011166a35185645a93c9c9a776c9d0375",
+    "subject": "(fixup) Add Temporal to \"Other properties of the global object\""
+   },
+   {
+    "adate": "2026-10-28T10:16:03-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "c067ca5011166a35185645a93c9c9a776c9d0375",
+    "parents": "32279f26b9b5d16f39f9f9b1bebe828edabc32f3",
+    "subject": "(fixup) Change toLocaleString parameter names to \"reserved\""
+   },
+   {
+    "adate": "2026-10-28T10:13:06-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "32279f26b9b5d16f39f9f9b1bebe828edabc32f3",
+    "parents": "a346bd4f020901a4c291be5ea2ff989f7268fc00",
+    "subject": "(fixup) Its get accessor function performs the following steps..."
+   },
+   {
+    "adate": "2026-10-27T09:22:12-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "a346bd4f020901a4c291be5ea2ff989f7268fc00",
+    "parents": "11cb52bae50bf97b861f5ffa045e60b4a6aa2914",
+    "subject": "(fixup) Move hour-only timespec into Time"
+   },
+   {
+    "adate": "2026-10-26T15:16:19-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "11cb52bae50bf97b861f5ffa045e60b4a6aa2914",
+    "parents": "64689dbecb3860ba5267d5c6d8452a4e8d31f0f8",
+    "subject": "(fixup) Make style parameter required in FormatOffsetTimeZoneIdentifier"
+   },
+   {
+    "adate": "2026-10-26T15:12:12-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "64689dbecb3860ba5267d5c6d8452a4e8d31f0f8",
+    "parents": "d4fd31b60fa8d86f83392284ea633d6e91f4a0d5",
+    "subject": "(fixup) Eliminate unnecessary comma in \"; else let\""
+   },
+   {
+    "adate": "2026-10-26T14:46:02-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "d4fd31b60fa8d86f83392284ea633d6e91f4a0d5",
+    "parents": "6110e3de558efd5d9fd780d791827008352cb66f",
+    "subject": "(fixup) Rename DifferenceISODateTime arguments"
+   },
+   {
+    "adate": "2026-10-26T14:19:50-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "6110e3de558efd5d9fd780d791827008352cb66f",
+    "parents": "3787451a5f2aa007b623ac33a6320d8f9b0ad8df",
+    "subject": "(fixup) Table formatting"
+   },
+   {
+    "adate": "2026-10-26T13:27:54-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "3787451a5f2aa007b623ac33a6320d8f9b0ad8df",
+    "parents": "95c6587acf1c6b8f6fb8ac435be3fe200a5fd8e4",
+    "subject": "(fixup) Add comma to \"but not iso8601\""
+   },
+   {
+    "adate": "2026-11-03T14:02:18-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "95c6587acf1c6b8f6fb8ac435be3fe200a5fd8e4",
+    "parents": "b84da4ea9595ef3bd188f8f820b2e5fadd65a553",
+    "subject": "(fixup) Split syntax and availability of calendar types in CanonicalizeCalendar"
+   },
+   {
+    "adate": "2026-10-26T11:55:47-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "b84da4ea9595ef3bd188f8f820b2e5fadd65a553",
+    "parents": "e2fb766fe6f99cff8a9c84854561ef2e474189df",
+    "subject": "(fixup) Eliminate unnecessary comma in \"either ... or a throw completion\""
+   },
+   {
+    "adate": "2026-10-23T16:04:39-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "e2fb766fe6f99cff8a9c84854561ef2e474189df",
+    "parents": "f3632acc405137938ba65d13e8c1f559bae67774",
+    "subject": "(fixup) Move missed NOTE into HTML comment"
+   },
+   {
+    "adate": "2026-10-23T15:59:44-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "f3632acc405137938ba65d13e8c1f559bae67774",
+    "parents": "88557fdc67a2fe091fe5287fe39ba74db34ee1af",
+    "subject": "(fixup) Misc alias renames"
+   },
+   {
+    "adate": "2026-10-23T15:48:54-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "88557fdc67a2fe091fe5287fe39ba74db34ee1af",
+    "parents": "c93da6472b030bb1f201038ae8b9e8c463b07bf1",
+    "subject": "(fixup) Remove AvailableCalendars"
+   },
+   {
+    "adate": "2026-10-23T15:45:54-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "c93da6472b030bb1f201038ae8b9e8c463b07bf1",
+    "parents": "eabba2059e2604ce7cf1c9e0bcbe1029598db1a7",
+    "subject": "(fixup) Correct calendar property key definition"
+   },
+   {
+    "adate": "2026-10-23T15:43:05-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "eabba2059e2604ce7cf1c9e0bcbe1029598db1a7",
+    "parents": "6de546f543807c3e5f7c7309af865dfe9aea31cb",
+    "subject": "(fixup) Correct ceiling definition"
+   },
+   {
+    "adate": "2026-10-23T15:34:06-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "6de546f543807c3e5f7c7309af865dfe9aea31cb",
+    "parents": "b3e9c2a3cb4cbf1fd61f00ef2ff9db4b8ae20d71",
+    "subject": "(fixup) Split out UnnormalizedUTCOffset from NormalizedUTCOffset"
+   },
+   {
+    "adate": "2026-10-23T13:42:18-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "b3e9c2a3cb4cbf1fd61f00ef2ff9db4b8ae20d71",
+    "parents": "8b7f35d9a2500aae04f56ad3f5a3ecffca7d8337",
+    "subject": "(fixup) Improve GetAvailableNamedTimeZoneIdentifier memoization"
+   },
+   {
+    "adate": "2026-10-23T13:38:31-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "8b7f35d9a2500aae04f56ad3f5a3ecffca7d8337",
+    "parents": "f5631fe9862f45a4ad0f677196f3cd9434eeca37",
+    "subject": "(fixup) Replace \"For each element/value\" with a more specific type"
+   },
+   {
+    "adate": "2026-10-23T13:33:18-04:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "f5631fe9862f45a4ad0f677196f3cd9434eeca37",
+    "parents": "50d26487c7ecde1284a498662fcc611ac8b0ab00",
+    "subject": "(fixup) Fix ISODateTimeWithinLimits range"
+   },
+   {
+    "adate": "2026-12-16T17:36:49-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "50d26487c7ecde1284a498662fcc611ac8b0ab00",
+    "parents": "85b88cfb86013590e7f5374d24e34a6ec842ad9e",
+    "subject": "(fixup) Incorrect replacement in previous commit"
+   },
+   {
+    "adate": "2026-10-18T01:30:46+02:00",
+    "author": "Nicol\u00f2 Ribaudo",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "85b88cfb86013590e7f5374d24e34a6ec842ad9e",
+    "parents": "8288de0bee3ea73d9e9879d03adbc187d9d15aeb",
+    "subject": "Apply simple suggestions from my review"
+   },
+   {
+    "adate": "2026-09-09T15:37:50-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "8288de0bee3ea73d9e9879d03adbc187d9d15aeb",
+    "parents": "1d30b65a2d95a886254c1f37e4f9836e26dfc231",
+    "subject": "(fixup) Tweak language in ISODateSurpasses note"
+   },
+   {
+    "adate": "2026-09-09T15:29:58-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "1d30b65a2d95a886254c1f37e4f9836e26dfc231",
+    "parents": "7d9be3cb0370e366772d3bf2549ee027db7b7fca",
+    "subject": "(fixup) Remove prose step from ISODateToEpochDays and use 1-based months"
+   },
+   {
+    "adate": "2026-05-19T08:23:56-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "7d9be3cb0370e366772d3bf2549ee027db7b7fca",
+    "parents": "77b2073cb13dd9d4cb29a4e65e9a6a0794556610",
+    "subject": "Normative: Fix condition for bounding window with zero start"
+   },
+   {
+    "adate": "2026-05-19T08:22:09-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "77b2073cb13dd9d4cb29a4e65e9a6a0794556610",
+    "parents": "582672277f960124edde28c39cfcf33ae6f2ddb7",
+    "subject": "Normative: Fix assertion in ZonedDateTime.round"
+   },
+   {
+    "adate": "2026-12-16T15:31:49-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "582672277f960124edde28c39cfcf33ae6f2ddb7",
+    "parents": "9d374676ae8c591aa1937f3dac3ae1d9ead4dfac",
+    "subject": "(fixup) Rebase on ParseTimeZoneOffsetString SDO"
+   },
+   {
+    "adate": "2026-11-05T13:31:57-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "9d374676ae8c591aa1937f3dac3ae1d9ead4dfac",
+    "parents": "d56df73b44ce1656a63ce57222c72ddf59e42b01",
+    "subject": "(fixup) Rebase on InLeapYear \u2192 IsLeapYear"
+   },
+   {
+    "adate": "2026-11-05T12:59:11-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "d56df73b44ce1656a63ce57222c72ddf59e42b01",
+    "parents": "bccce99f241abe135ce3559bf803638ada08b9ed",
+    "subject": "(fixup) Rebase the mention of the RFC 9557 grammar"
+   },
+   {
+    "adate": "2026-11-09T16:13:35-05:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "bccce99f241abe135ce3559bf803638ada08b9ed",
+    "parents": "c5a2252dd472404571df81b70a1900735038cdb4",
+    "subject": "(fixup) Rearrange \"Properties Of ...\" sections"
+   },
+   {
+    "adate": "2026-11-05T12:58:51-07:00",
+    "author": "Philip Chimento",
+    "date": "2026-12-17T13:30:25-07:00",
+    "hash": "c5a2252dd472404571df81b70a1900735038cdb4",
+    "parents": "448ad87fe4ba07287d18e56065ba27408385ed35",
+    "subject": "Normative: Temporal stage 4"
    }
   ],
-  "title": "Editorial: Qualify the note about constructor methods",
-  "updated_at": "2026-12-17T03:56:15Z"
+  "title": "Temporal stage 4, round 3",
+  "updated_at": "2026-12-17T20:41:57Z"
  },
  {
-  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-  "created_at": "2026-12-16T01:04:14Z",
-  "head": "d1ba10f3558b72642487f8a0e1c800299329e66e",
-  "login": "JinDX",
-  "number": 4130,
-  "ref": "editorial/safe-integer-rounding-20261215",
+  "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
+  "created_at": "2026-12-17T19:46:24Z",
+  "head": "b7da4ac9b6584a4fdf2449b8c6db4f559a80a7ad",
+  "login": "gibson042",
+  "number": 4133,
+  "ref": "2026-12-required-internal-slots",
   "revs": [
    {
-    "adate": "2026-12-17T11:56:21+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-17T11:56:21+08:00",
-    "hash": "d1ba10f3558b72642487f8a0e1c800299329e66e",
-    "parents": "64d293e238b1ed103a458ee1bc33585e034cb174 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-    "subject": "Merge branch 'main' into editorial/safe-integer-rounding-20261215"
-   },
-   {
-    "adate": "2026-12-15T20:16:08+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-15T20:16:08+08:00",
-    "hash": "64d293e238b1ed103a458ee1bc33585e034cb174",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Editorial: Correct the safe integer rounding notes"
+    "adate": "2026-12-17T14:44:45-05:00",
+    "author": "Richard Gibson",
+    "date": "2026-12-17T14:44:45-05:00",
+    "hash": "b7da4ac9b6584a4fdf2449b8c6db4f559a80a7ad",
+    "parents": "448ad87fe4ba07287d18e56065ba27408385ed35",
+    "subject": "Editorial: Improve the definition and initialization of required internal slots"
    }
   ],
-  "title": "Editorial: Correct the safe integer rounding notes",
-  "updated_at": "2026-12-17T03:56:24Z"
+  "title": "Editorial: Improve the definition and initialization of required internal slots",
+  "updated_at": "2026-12-17T19:52:29Z"
  },
  {
   "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
@@ -413,26 +965,6 @@
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-12-02T21:15:46Z",
-  "head": "991c27e945575452002c0bf8c2e2dc04573e7ce7",
-  "login": "gibson042",
-  "number": 4113,
-  "ref": "2026-12-catch-parameter-shadowing",
-  "revs": [
-   {
-    "adate": "2026-12-02T16:14:42-05:00",
-    "author": "Richard Gibson",
-    "date": "2026-12-02T16:14:42-05:00",
-    "hash": "991c27e945575452002c0bf8c2e2dc04573e7ce7",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Editorial: Tweak the wording for VariableStatements in Catch Blocks"
-   }
-  ],
-  "title": "Editorial: Tweak the wording for VariableStatements in Catch Blocks",
-  "updated_at": "2026-12-02T21:21:04Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-12-02T21:06:50Z",
   "head": "22227f92eb2aec60b467bddf7a4d295d373182cf",
   "login": "gibson042",
@@ -558,26 +1090,6 @@
   ],
   "title": "Editorial: Add emu-xref elements for references to |UniqueFormalParameters| early errors",
   "updated_at": "2026-11-28T17:35:09Z"
- },
- {
-  "base": "25bffa538266b6b9a1b92d5f843f9fc98c7d79e2",
-  "created_at": "2026-11-27T20:39:24Z",
-  "head": "1bba23047795c3498c0b93f6eccdf233bf002f9c",
-  "login": "ptomato",
-  "number": 4107,
-  "ref": "parsetimezoneoffsetstring-sdo",
-  "revs": [
-   {
-    "adate": "2026-11-27T21:19:33+01:00",
-    "author": "Philip Chimento",
-    "date": "2026-12-17T00:22:29+01:00",
-    "hash": "1bba23047795c3498c0b93f6eccdf233bf002f9c",
-    "parents": "25bffa538266b6b9a1b92d5f843f9fc98c7d79e2",
-    "subject": "Editorial: Convert ParseTimeZoneOffsetString to SDO"
-   }
-  ],
-  "title": "Editorial: Convert ParseTimeZoneOffsetString to SDO",
-  "updated_at": "2026-12-16T23:22:51Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -1358,778 +1870,6 @@
   ],
   "title": "Editorial: add grouping parens to chained infix ops where order matters",
   "updated_at": "2026-09-03T20:18:59Z"
- },
- {
-  "base": "dcf59856a8184792a9e42f0ffb7dc064094a5dcc",
-  "created_at": "2026-09-01T00:13:07Z",
-  "head": "52b6603fef0f746ccb1bf4d2f30c60da2776ec06",
-  "login": "ptomato",
-  "number": 3966,
-  "ref": "temporal-stage-4-round-2",
-  "revs": [
-   {
-    "adate": "2026-10-18T01:30:46+02:00",
-    "author": "Nicol\u00f2 Ribaudo",
-    "date": "2026-10-22T13:12:50-07:00",
-    "hash": "52b6603fef0f746ccb1bf4d2f30c60da2776ec06",
-    "parents": "3d4a6e7124a6878cb5af3132af7e01e01a88317f",
-    "subject": "Apply simple suggestions from my review"
-   },
-   {
-    "adate": "2026-09-09T15:37:50-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T15:37:50-07:00",
-    "hash": "3d4a6e7124a6878cb5af3132af7e01e01a88317f",
-    "parents": "e879fd351a72826dbf29375b5187a564c571017c",
-    "subject": "(fixup) Tweak language in ISODateSurpasses note"
-   },
-   {
-    "adate": "2026-09-09T15:29:58-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T15:29:58-07:00",
-    "hash": "e879fd351a72826dbf29375b5187a564c571017c",
-    "parents": "ad42676c71dcf18ba42277ba76395db6cb802f58",
-    "subject": "(fixup) Remove prose step from ISODateToEpochDays and use 1-based months"
-   },
-   {
-    "adate": "2026-09-09T12:26:22-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T12:26:22-07:00",
-    "hash": "ad42676c71dcf18ba42277ba76395db6cb802f58",
-    "parents": "4957bb7a324c14f844b401112fc6e0d40f227c8a",
-    "subject": "(fixup) Remove IsOffsetTimeZoneIdentifier in favour of grammar definition"
-   },
-   {
-    "adate": "2026-09-09T12:12:42-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T12:12:42-07:00",
-    "hash": "4957bb7a324c14f844b401112fc6e0d40f227c8a",
-    "parents": "54373790587af9c880a69aa13e675edd39bd3063",
-    "subject": "(fixup) Include normative reference to TZDB, any version"
-   },
-   {
-    "adate": "2026-09-09T11:58:17-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T11:58:55-07:00",
-    "hash": "54373790587af9c880a69aa13e675edd39bd3063",
-    "parents": "ef32500b5da3582e3333cc8fc23a933073459114",
-    "subject": "(fixup) Tighten return type of TemporalUnitLength"
-   },
-   {
-    "adate": "2026-09-09T11:57:50-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T11:57:50-07:00",
-    "hash": "ef32500b5da3582e3333cc8fc23a933073459114",
-    "parents": "f611f74cdfb51e60b09dba12b37d613873e0135f",
-    "subject": "(fixup) Typo"
-   },
-   {
-    "adate": "2026-09-09T11:57:20-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-09-09T11:57:20-07:00",
-    "hash": "f611f74cdfb51e60b09dba12b37d613873e0135f",
-    "parents": "f380aa760b29eea780d91c2f37fbcc1332efe765",
-    "subject": "Update ecmarkup"
-   },
-   {
-    "adate": "2026-08-31T17:41:01-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:41:01-07:00",
-    "hash": "f380aa760b29eea780d91c2f37fbcc1332efe765",
-    "parents": "d174999b4dbb61da5a0e11da82dbd96e99c3fc4c",
-    "subject": "(fixup) Address alias abbreviation rules"
-   },
-   {
-    "adate": "2026-08-31T17:07:08-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:07:08-07:00",
-    "hash": "d174999b4dbb61da5a0e11da82dbd96e99c3fc4c",
-    "parents": "95e12f2b93259e4189a7ee689977ba8b443b8475",
-    "subject": "(fixup) Adjust types of time fields of Calendar Fields Record"
-   },
-   {
-    "adate": "2026-08-31T09:19:27-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "95e12f2b93259e4189a7ee689977ba8b443b8475",
-    "parents": "1658c14ad29a4457958719b1256b128a48884dd9",
-    "subject": "(fixup) Define \"known calendar type\" separate from \"calendar type\""
-   },
-   {
-    "adate": "2026-08-28T16:44:55-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "1658c14ad29a4457958719b1256b128a48884dd9",
-    "parents": "68f2f2e349407aa802d26443f0d437d4d4af2d67",
-    "subject": "(fixup) Define \"earlier\" and \"later\" for ISO Date-Time Records"
-   },
-   {
-    "adate": "2026-08-28T16:26:21-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "68f2f2e349407aa802d26443f0d437d4d4af2d67",
-    "parents": "28eee3777f8995f39b3f3ad3c54c8e199c76b41e",
-    "subject": "(fixup) Memoize GetAvailableNamedTimeZoneIdentifier in agent record"
-   },
-   {
-    "adate": "2026-08-27T15:22:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "28eee3777f8995f39b3f3ad3c54c8e199c76b41e",
-    "parents": "161cfd738f99751d0d7cb776c58a61d540cfcbfc",
-    "subject": "(fixup) Make TimeDurationFromComponents fallible"
-   },
-   {
-    "adate": "2026-08-27T14:58:07-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "161cfd738f99751d0d7cb776c58a61d540cfcbfc",
-    "parents": "eccf803005def6806df70285ecbb61cc95d31bcf",
-    "subject": "(fixup) Regularize cross-references to Temporal methods"
-   },
-   {
-    "adate": "2026-08-27T11:29:56-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "eccf803005def6806df70285ecbb61cc95d31bcf",
-    "parents": "794d82f69a01cf14fa3cc147dc3497fefe33fd70",
-    "subject": "(fixup) Explain how public APIs flow to AOs"
-   },
-   {
-    "adate": "2026-08-26T17:31:43-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "794d82f69a01cf14fa3cc147dc3497fefe33fd70",
-    "parents": "61e97f719bdbbe05800a4a94c90181fd4bbb3994",
-    "subject": "(fixup) Be explicit about association between largestUnit and 0 fields in NonISODateUntil"
-   },
-   {
-    "adate": "2026-08-26T09:24:22-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "61e97f719bdbbe05800a4a94c90181fd4bbb3994",
-    "parents": "98c6709c300463b31f5d698de275c380206f9b56",
-    "subject": "(fixup) Refactor BubbleRelativeDuration not to use table lookups"
-   },
-   {
-    "adate": "2026-08-26T08:42:27-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "98c6709c300463b31f5d698de275c380206f9b56",
-    "parents": "770a054aa0431f8b9061e93cfee3a8d0a58d6e27",
-    "subject": "(fixup) Remove \"Plural name\" column from units table"
-   },
-   {
-    "adate": "2026-08-25T18:07:11-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "770a054aa0431f8b9061e93cfee3a8d0a58d6e27",
-    "parents": "974b3f7d68a01f9fcfe649614d06123c798b2ccc",
-    "subject": "(fixup) Rewrite LargerOfTwoTemporalUnits not to use table lookups"
-   },
-   {
-    "adate": "2026-08-25T18:01:14-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "974b3f7d68a01f9fcfe649614d06123c798b2ccc",
-    "parents": "348e51bc002cdd85f334e2cff2aebb8cddfbf04a",
-    "subject": "(fixup) Remove \"Length in Nanoseconds\" column from Temporal units table"
-   },
-   {
-    "adate": "2026-08-25T17:51:24-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "348e51bc002cdd85f334e2cff2aebb8cddfbf04a",
-    "parents": "ce6c9c190416b83c0e695cbf0358ea4f8e0745b9",
-    "subject": "(fixup) Rewrite MaximumTemporalDurationRoundingIncrement to not use table lookups"
-   },
-   {
-    "adate": "2026-08-25T17:45:16-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "ce6c9c190416b83c0e695cbf0358ea4f8e0745b9",
-    "parents": "16dfce0532d3fc1a34f44ac809aa96ccede749ce",
-    "subject": "(fixup) Rewrite GetUnsignedRoundingMode not to use table lookups"
-   },
-   {
-    "adate": "2026-08-25T17:23:55-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "16dfce0532d3fc1a34f44ac809aa96ccede749ce",
-    "parents": "21271588aad228ad053c02a067edc22465f1e9a1",
-    "subject": "(fixup) Remove the Property Key column of Calendar Fields Record table"
-   },
-   {
-    "adate": "2026-08-25T17:20:16-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:03:25-07:00",
-    "hash": "21271588aad228ad053c02a067edc22465f1e9a1",
-    "parents": "8e7362dec5da016f22edcb7000af6467f32e161d",
-    "subject": "(fixup) Rewrite PrepareCalendarFields not to use table lookups"
-   },
-   {
-    "adate": "2026-08-25T16:50:02-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "8e7362dec5da016f22edcb7000af6467f32e161d",
-    "parents": "c06fa7da4acf150ea53d81e8cea62806a61f1072",
-    "subject": "(fixup) Remove Default column of Calendar Fields Record table"
-   },
-   {
-    "adate": "2026-08-25T16:36:00-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "c06fa7da4acf150ea53d81e8cea62806a61f1072",
-    "parents": "12d37e43d759cac868c2cd741a34cdbd695e08b6",
-    "subject": "(fixup) Inline CalendarFieldKeysPresent into CalendarFieldKeysToIgnore"
-   },
-   {
-    "adate": "2026-08-25T16:23:08-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "12d37e43d759cac868c2cd741a34cdbd695e08b6",
-    "parents": "5d204ca8655b3df18cd1c4ad4fc451c72a246c79",
-    "subject": "(fixup) Rewrite CalendarMergeFields not to use table lookups"
-   },
-   {
-    "adate": "2026-08-25T16:07:29-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "5d204ca8655b3df18cd1c4ad4fc451c72a246c79",
-    "parents": "9c3df60041aa28e01383ae2468d53e607acbd19c",
-    "subject": "(fixup) Rewrite CalendarFieldKeysPresent not to use table lookups"
-   },
-   {
-    "adate": "2026-08-25T15:40:48-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "9c3df60041aa28e01383ae2468d53e607acbd19c",
-    "parents": "80404bf54ba777592e06106fb176192d7d044971",
-    "subject": "(fixup) Fix table name"
-   },
-   {
-    "adate": "2026-08-25T15:37:09-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "80404bf54ba777592e06106fb176192d7d044971",
-    "parents": "27ab36453d244d2d4396d2fe1219ca74793e0f6b",
-    "subject": "(fixup) Remove Enumeration Key column of Calendar Fields Record table"
-   },
-   {
-    "adate": "2026-08-13T18:46:27-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "27ab36453d244d2d4396d2fe1219ca74793e0f6b",
-    "parents": "66a2172d982860538e66c79eb03630ce56a757f7",
-    "subject": "(fixup) Clarification that -00:00 is not a normalized offset time zone"
-   },
-   {
-    "adate": "2026-08-11T17:28:09-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "66a2172d982860538e66c79eb03630ce56a757f7",
-    "parents": "76b135843ce199f1a638dd7f532be7e269b3d0f4",
-    "subject": "(fixup) Use strings instead of enums for time zone transition direction"
-   },
-   {
-    "adate": "2026-08-11T17:26:14-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "76b135843ce199f1a638dd7f532be7e269b3d0f4",
-    "parents": "217efd453f8a2f94db2e740f5316f92377d069da",
-    "subject": "(fixup) Use strings instead of enums for rounding modes"
-   },
-   {
-    "adate": "2026-08-11T16:27:19-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "217efd453f8a2f94db2e740f5316f92377d069da",
-    "parents": "78c0a2db733978ca8ee310227aa7340887f0696c",
-    "subject": "(fixup) Use strings instead of enums for toString show options"
-   },
-   {
-    "adate": "2026-08-11T16:20:57-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "78c0a2db733978ca8ee310227aa7340887f0696c",
-    "parents": "0dfe606411b017143c44416aa5b40383b3ac291d",
-    "subject": "(fixup) Use strings instead of enums for offset option"
-   },
-   {
-    "adate": "2026-08-11T16:18:59-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "0dfe606411b017143c44416aa5b40383b3ac291d",
-    "parents": "9b1553fd49c706c1a70ac3fb7c43911e7bc0df92",
-    "subject": "(fixup) Use strings instead of enums for disambiguation option"
-   },
-   {
-    "adate": "2026-08-11T16:15:34-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "9b1553fd49c706c1a70ac3fb7c43911e7bc0df92",
-    "parents": "b40c91702cdecd6f9ade1239392f775f99c2f011",
-    "subject": "(fixup) Use strings instead of enums for overflow option"
-   },
-   {
-    "adate": "2026-08-11T12:23:35-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "b40c91702cdecd6f9ade1239392f775f99c2f011",
-    "parents": "2b229f25e131ed243a57d11cf1aced2f135b47c6",
-    "subject": "(fixup) Use strings instead of enums for Temporal units"
-   },
-   {
-    "adate": "2026-08-10T18:08:27-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "2b229f25e131ed243a57d11cf1aced2f135b47c6",
-    "parents": "c0f5192a57b71d68b3d10876fa362a71abe7532f",
-    "subject": "(fixup) Shorten ridiculously long description of ParseTemporalTimeZoneString"
-   },
-   {
-    "adate": "2026-08-10T18:01:48-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "c0f5192a57b71d68b3d10876fa362a71abe7532f",
-    "parents": "bdeae77c78c7200ade12ea068b1ca2ac44f61320",
-    "subject": "(fixup) Drop \"either\" and \"one of\" from \"_arg_: either X or Y\""
-   },
-   {
-    "adate": "2026-08-10T11:42:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "bdeae77c78c7200ade12ea068b1ca2ac44f61320",
-    "parents": "776f3508c47f1a21a4ab18dab27e730d22516e4c",
-    "subject": "(fixup) Discontinue use of NumberToBigInt for epoch ms-to-ns conversion"
-   },
-   {
-    "adate": "2026-08-09T09:16:30-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "776f3508c47f1a21a4ab18dab27e730d22516e4c",
-    "parents": "d46729577a8b639d7126fcbd053fe221caa25adf",
-    "subject": "(fixup) Change notes about property read order to HTML comments"
-   },
-   {
-    "adate": "2026-08-08T17:25:22-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "d46729577a8b639d7126fcbd053fe221caa25adf",
-    "parents": "3062a43b6ffb1a003e29c1f88014e58f89816807",
-    "subject": "(fixup) Duplicate |MinuteSecond| nonterminal"
-   },
-   {
-    "adate": "2026-08-05T15:21:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "3062a43b6ffb1a003e29c1f88014e58f89816807",
-    "parents": "4e644d3c3ed1b8e6d593f5f3459ecc7f4151a81f",
-    "subject": "(fixup) Make ParseISODateTime use fixed enums"
-   },
-   {
-    "adate": "2026-08-05T14:22:13-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "4e644d3c3ed1b8e6d593f5f3459ecc7f4151a81f",
-    "parents": "bb357b94fa1e1d471ea42e67fd74cc0c61bed38f",
-    "subject": "(fixup) Make PrepareCalendarFields use fixed enums, not field lists"
-   },
-   {
-    "adate": "2026-08-04T16:29:02-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:41-07:00",
-    "hash": "bb357b94fa1e1d471ea42e67fd74cc0c61bed38f",
-    "parents": "826f923d09de51f827236750c9b58d799ebe9613",
-    "subject": "(fixup) Remove dynamic conversion operation from calendar fields table"
-   },
-   {
-    "adate": "2026-08-05T13:19:46-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "826f923d09de51f827236750c9b58d799ebe9613",
-    "parents": "8fdaa39d677b2f239c4c6e2010784faaa5d58a5c",
-    "subject": "(fixup) Change prose in GetStartOfDay to algorithm steps"
-   },
-   {
-    "adate": "2026-08-05T12:26:31-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "8fdaa39d677b2f239c4c6e2010784faaa5d58a5c",
-    "parents": "a39a44d98fce5faa32c48e1d7abdf283a9d459c1",
-    "subject": "(fixup) Add note about optional parameters in Duration.toLocaleString"
-   },
-   {
-    "adate": "2026-08-05T12:25:39-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "a39a44d98fce5faa32c48e1d7abdf283a9d459c1",
-    "parents": "34ca9fd32c2429f9c3ecb99719a1cdcd082206d5",
-    "subject": "(fixup) Reword \"specified in the ECMA-402 specification\""
-   },
-   {
-    "adate": "2026-08-05T12:00:50-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "34ca9fd32c2429f9c3ecb99719a1cdcd082206d5",
-    "parents": "3d3ace6491700d58bf81004e668fb77d68f03386",
-    "subject": "(fixup) Rebase on https://github.com/tc39/ecma262/pull/3939"
-   },
-   {
-    "adate": "2026-08-05T11:16:27-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "3d3ace6491700d58bf81004e668fb77d68f03386",
-    "parents": "519c1d52e98cef374b655cf0d22816c73ae3e584",
-    "subject": "(fixup) Clarify what IsPartialTemporalObject filters for"
-   },
-   {
-    "adate": "2026-08-04T18:08:56-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "519c1d52e98cef374b655cf0d22816c73ae3e584",
-    "parents": "e6e5e14575ebdb08cc2f728c194fd840f105b70a",
-    "subject": "(fixup) Add assertions for mutual exclusivity of Time Zone Identifier Parse Records"
-   },
-   {
-    "adate": "2026-08-04T17:55:11-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:15-07:00",
-    "hash": "e6e5e14575ebdb08cc2f728c194fd840f105b70a",
-    "parents": "cd3d83dacffc293df62f3820d91882de7866d570",
-    "subject": "(fixup) Remove misplaced emu-note"
-   },
-   {
-    "adate": "2026-08-05T15:06:17-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "cd3d83dacffc293df62f3820d91882de7866d570",
-    "parents": "688bdf6548f227965b6e497f1a3d7713a319f5b9",
-    "subject": "(fixup) Swap parameter order of TimeDurationFromEpochNanosecondsDifference"
-   },
-   {
-    "adate": "2026-08-04T17:38:30-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "688bdf6548f227965b6e497f1a3d7713a319f5b9",
-    "parents": "10d05ff9128e656e93fb7236941e58ced50c29ed",
-    "subject": "(fixup) Regularize all \"one\" and \"two\" aliases"
-   },
-   {
-    "adate": "2026-08-04T16:57:58-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "10d05ff9128e656e93fb7236941e58ced50c29ed",
-    "parents": "59fd931caaa496903215e4c501a3574dbcf5031e",
-    "subject": "(fixup) Tighten Year-Week Record definitions"
-   },
-   {
-    "adate": "2026-08-04T16:13:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "59fd931caaa496903215e4c501a3574dbcf5031e",
-    "parents": "1eab3b981a117c7e1875d2a865ad01eefb2cfb95",
-    "subject": "(fixup) Clarify comparison return values"
-   },
-   {
-    "adate": "2026-08-04T15:30:33-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "1eab3b981a117c7e1875d2a865ad01eefb2cfb95",
-    "parents": "8ee86972ecbc0b6dad4a62d266915dd48ee5b34a",
-    "subject": "(fixup) Remove IsCalendarUnit and unit categories"
-   },
-   {
-    "adate": "2026-08-04T13:34:09-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "8ee86972ecbc0b6dad4a62d266915dd48ee5b34a",
-    "parents": "8a87a0edf7befb351d02dd65921675ed3095d3ff",
-    "subject": "(fixup) Clarify \"valid date\" and Calendar-to-ISO operations"
-   },
-   {
-    "adate": "2026-08-04T11:16:33-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "8a87a0edf7befb351d02dd65921675ed3095d3ff",
-    "parents": "11168d6ea3f9ecb7f63dd8d53c5bc5c23799a3c8",
-    "subject": "(fixup) Invert logic in RoundTime"
-   },
-   {
-    "adate": "2026-08-03T18:10:23-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "11168d6ea3f9ecb7f63dd8d53c5bc5c23799a3c8",
-    "parents": "64176f12709c6c96b9f586e8a812a3f9b0e25d59",
-    "subject": "(fixup) Be clearer about the [[Days]] field of Time Record"
-   },
-   {
-    "adate": "2026-08-03T17:45:33-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "64176f12709c6c96b9f586e8a812a3f9b0e25d59",
-    "parents": "dd4e76f23f11e6e302a251bfcfe4e5369a6e5c44",
-    "subject": "(fixup) Add \"ceiling\" mathematical operation"
-   },
-   {
-    "adate": "2026-08-03T17:39:02-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "dd4e76f23f11e6e302a251bfcfe4e5369a6e5c44",
-    "parents": "c8a5e1515abe122a298bdbdc1c46ca7f1eebc922",
-    "subject": "(fixup) Unsigned rounding mode"
-   },
-   {
-    "adate": "2026-08-03T17:30:52-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "c8a5e1515abe122a298bdbdc1c46ca7f1eebc922",
-    "parents": "508bc07d9a4acde098907205727b763675eb5ac7",
-    "subject": "(fixup) Fix ISODateTimeWithinLimits to be clearer about interval"
-   },
-   {
-    "adate": "2026-08-03T18:05:09-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "508bc07d9a4acde098907205727b763675eb5ac7",
-    "parents": "dc6a1c723a0b89e405c8b3894864bed64c061630",
-    "subject": "(fixup) Make CreateTimeRecord fallible"
-   },
-   {
-    "adate": "2026-08-03T17:14:34-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "dc6a1c723a0b89e405c8b3894864bed64c061630",
-    "parents": "fea60a858d1b3c26b157d78b9f7aca91925f566c",
-    "subject": "(fixup) Make CreateISODateRecord fallible"
-   },
-   {
-    "adate": "2026-08-03T16:34:38-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "fea60a858d1b3c26b157d78b9f7aca91925f566c",
-    "parents": "ccdd83079c0151c675aa93cad2a84b3793456ebb",
-    "subject": "(fixup) Change arguments order of ISODateSurpasses"
-   },
-   {
-    "adate": "2026-08-03T11:29:02-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "ccdd83079c0151c675aa93cad2a84b3793456ebb",
-    "parents": "2d303e6bf2db69c480ccf61d53502befad0dd9d6",
-    "subject": "(fixup) Add notes about Duration field storage requirements"
-   },
-   {
-    "adate": "2026-08-03T09:51:30-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "2d303e6bf2db69c480ccf61d53502befad0dd9d6",
-    "parents": "a5e7ea6b3ab38bb0b0c6f3b46481666c0576b4c5",
-    "subject": "(fixup) Change definition of Set to allow usage outside memory model"
-   },
-   {
-    "adate": "2026-07-31T18:04:07-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "a5e7ea6b3ab38bb0b0c6f3b46481666c0576b4c5",
-    "parents": "70d6890616af837f61abc107f48e78d48abfbe56",
-    "subject": "(fixup) Move CalendarExtraFields implementation-defined description"
-   },
-   {
-    "adate": "2026-08-03T17:35:43-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "70d6890616af837f61abc107f48e78d48abfbe56",
-    "parents": "14727bf4479571dee5b470d670cc1f188939a9a4",
-    "subject": "(fixup) Use EMPTY as optional value in GetTemporalRelativeToOption"
-   },
-   {
-    "adate": "2026-07-31T15:03:16-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "14727bf4479571dee5b470d670cc1f188939a9a4",
-    "parents": "6065cb010b5eba2518c25e843e3837b233e48dea",
-    "subject": "(fixup) Look for [[Calendar]] internal slot on calendar-carrying types"
-   },
-   {
-    "adate": "2026-07-31T14:57:50-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "6065cb010b5eba2518c25e843e3837b233e48dea",
-    "parents": "9aa0b45d3850336cf6c86ffc0e6c1423b06aa9ef",
-    "subject": "(fixup) Define canonical form of calendar types in terms of RFC 9557 grammar"
-   },
-   {
-    "adate": "2026-08-27T15:11:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "9aa0b45d3850336cf6c86ffc0e6c1423b06aa9ef",
-    "parents": "1f1d655e2315248b062e00881af3f6d0279f7568",
-    "subject": "(fixup) Change \"absent\" value in Partial Duration Record from undefined to EMPTY"
-   },
-   {
-    "adate": "2026-07-31T13:20:59-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "1f1d655e2315248b062e00881af3f6d0279f7568",
-    "parents": "9d3f2d4196ef1c812aaa8494d4d796b5ecfdba4a",
-    "subject": "(optional) Change \"absent\" value of time zone in duration rounding"
-   },
-   {
-    "adate": "2026-07-31T13:10:25-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "9d3f2d4196ef1c812aaa8494d4d796b5ecfdba4a",
-    "parents": "8419e8e7eb6b09b8410024cc715be5c2c8a01041",
-    "subject": "(optional) Change sentinel value in MaximumTemporalDurationRoundingIncrement to NO-MAXIMUM"
-   },
-   {
-    "adate": "2026-07-31T13:27:20-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "8419e8e7eb6b09b8410024cc715be5c2c8a01041",
-    "parents": "11a47ed166fa3c638e04b82bb5023491428c5975",
-    "subject": "(fixup) Change use of UNSET in unit-valued options"
-   },
-   {
-    "adate": "2026-08-25T15:23:38-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "11a47ed166fa3c638e04b82bb5023491428c5975",
-    "parents": "22a1f88c23d7307b73df8182787f4183f33df4b8",
-    "subject": "(fixup) Change \"absent\" value in Calendar Date Record from undefined to EMPTY"
-   },
-   {
-    "adate": "2026-07-31T13:05:31-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "22a1f88c23d7307b73df8182787f4183f33df4b8",
-    "parents": "44019d5ffc2cd85dd99671484f209b6932de214c",
-    "subject": "(fixup) Change \"absent\" value in Calendar Fields Record from UNSET to EMPTY"
-   },
-   {
-    "adate": "2026-07-30T17:17:10-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "44019d5ffc2cd85dd99671484f209b6932de214c",
-    "parents": "d1e660c1522defc1f9bae90dd091109bb6f774de",
-    "subject": "(fixup) Rename CheckISODaysRange \u2192 ValidateISODaysRange"
-   },
-   {
-    "adate": "2026-07-30T17:11:06-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "d1e660c1522defc1f9bae90dd091109bb6f774de",
-    "parents": "c1ab1b0afd10fd197552d780756fe3bce4bbd3a5",
-    "subject": "(fixup) Inline CombineISODateAndTimeRecord"
-   },
-   {
-    "adate": "2026-07-30T15:40:52-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "c1ab1b0afd10fd197552d780756fe3bce4bbd3a5",
-    "parents": "c985ab524426c287e120b1ccaa0bc47c5d8c6afd",
-    "subject": "(fixup) Rename IsValidEpochNanoseconds \u2192 IsWithinEpochNanosecondsInterval"
-   },
-   {
-    "adate": "2026-07-30T13:01:33-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "c985ab524426c287e120b1ccaa0bc47c5d8c6afd",
-    "parents": "6e5c88bfddecb68e62d6c0b2ddc0ee7effdff289",
-    "subject": "(fixup) Replace \"TemporalTimeLike Record\" with \"partial Time Record\""
-   },
-   {
-    "adate": "2026-08-04T16:59:56-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "6e5c88bfddecb68e62d6c0b2ddc0ee7effdff289",
-    "parents": "3b891e74e826204ecabc518a511fad5ad82d8e54",
-    "subject": "(fixup) Further proofreading from Philip"
-   },
-   {
-    "adate": "2026-07-30T12:10:49-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "3b891e74e826204ecabc518a511fad5ad82d8e54",
-    "parents": "01715a4960058cb1f29c1b03d33bdc079ecf5995",
-    "subject": "(fixup) Proofreading and minor textual comments from Nicol\u00f2's review"
-   },
-   {
-    "adate": "2026-07-24T16:51:28-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:02:14-07:00",
-    "hash": "01715a4960058cb1f29c1b03d33bdc079ecf5995",
-    "parents": "0b1cb6a6c4cb40d1af1c891a971e0fe053075966",
-    "subject": "(fixup) Proofreading and minor textual comments from Michael's review"
-   },
-   {
-    "adate": "2026-08-08T15:59:31-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "0b1cb6a6c4cb40d1af1c891a971e0fe053075966",
-    "parents": "ed18c4596ae203df9dfe4c33d37f55ef125e3ca9",
-    "subject": "(fixup) Write out \"epochNanoseconds\" and similar names"
-   },
-   {
-    "adate": "2026-08-08T15:39:46-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "ed18c4596ae203df9dfe4c33d37f55ef125e3ca9",
-    "parents": "f803369dc2245e899537cd086aaf6ebfd614ab7f",
-    "subject": "(fixup) Change \"epoch nanoseconds value\" to \"epoch nanoseconds count\""
-   },
-   {
-    "adate": "2026-08-07T11:39:50-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "f803369dc2245e899537cd086aaf6ebfd614ab7f",
-    "parents": "d9589c220188e832ec414083eff900a846dea7b8",
-    "subject": "(fixup) Remove Date Equations section"
-   },
-   {
-    "adate": "2026-02-25T10:03:45-08:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "d9589c220188e832ec414083eff900a846dea7b8",
-    "parents": "a49deae1ca703ec9ec1e84e762aca3184e087ecf",
-    "subject": "(optional) Change approach for specifying CanonicalizeCalendar"
-   },
-   {
-    "adate": "2026-05-19T08:23:56-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "a49deae1ca703ec9ec1e84e762aca3184e087ecf",
-    "parents": "5f44331e0a11f81e17948272d5a4963b2339fd5f",
-    "subject": "Normative: Fix condition for bounding window with zero start"
-   },
-   {
-    "adate": "2026-05-19T08:22:09-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:55-07:00",
-    "hash": "5f44331e0a11f81e17948272d5a4963b2339fd5f",
-    "parents": "9efde03309f5a6214afe5586803fe4cb998bd372",
-    "subject": "Normative: Fix assertion in ZonedDateTime.round"
-   },
-   {
-    "adate": "2026-02-16T11:13:07-08:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T17:01:52-07:00",
-    "hash": "9efde03309f5a6214afe5586803fe4cb998bd372",
-    "parents": "7b3ac8a6755c7424e0daa6dfb5ccdd3d661042b2",
-    "subject": "Normative: Temporal stage 4"
-   },
-   {
-    "adate": "2026-08-31T10:52:32-07:00",
-    "author": "Philip Chimento",
-    "date": "2026-08-31T10:52:53-07:00",
-    "hash": "7b3ac8a6755c7424e0daa6dfb5ccdd3d661042b2",
-    "parents": "dcf59856a8184792a9e42f0ffb7dc064094a5dcc",
-    "subject": "Update ecmarkup"
-   }
-  ],
-  "title": "Temporal stage 4, round 2",
-  "updated_at": "2026-10-23T08:23:12Z"
  },
  {
   "base": "ed463bc10dbeaad0410ce67e541a77ea8e9900a5",
