@@ -1,12 +1,20 @@
 [
  {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
   "created_at": "2026-12-16T01:04:26Z",
-  "head": "782692298dfac71d9235c517b9278fd4a2a93b7f",
+  "head": "2daf5344169694f49e15d03cb1d1e3162efac54d",
   "login": "JinDX",
   "number": 4131,
   "ref": "editorial/constructor-method-note-20261215",
   "revs": [
+   {
+    "adate": "2026-12-17T11:56:13+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T11:56:13+08:00",
+    "hash": "2daf5344169694f49e15d03cb1d1e3162efac54d",
+    "parents": "782692298dfac71d9235c517b9278fd4a2a93b7f 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
+    "subject": "Merge branch 'main' into editorial/constructor-method-note-20261215"
+   },
    {
     "adate": "2026-12-17T09:13:33+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -25,16 +33,24 @@
    }
   ],
   "title": "Editorial: Qualify the note about constructor methods",
-  "updated_at": "2026-12-17T01:14:24Z"
+  "updated_at": "2026-12-17T03:56:15Z"
  },
  {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
   "created_at": "2026-12-16T01:04:14Z",
-  "head": "64d293e238b1ed103a458ee1bc33585e034cb174",
+  "head": "d1ba10f3558b72642487f8a0e1c800299329e66e",
   "login": "JinDX",
   "number": 4130,
   "ref": "editorial/safe-integer-rounding-20261215",
   "revs": [
+   {
+    "adate": "2026-12-17T11:56:21+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T11:56:21+08:00",
+    "hash": "d1ba10f3558b72642487f8a0e1c800299329e66e",
+    "parents": "64d293e238b1ed103a458ee1bc33585e034cb174 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
+    "subject": "Merge branch 'main' into editorial/safe-integer-rounding-20261215"
+   },
    {
     "adate": "2026-12-15T20:16:08+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -45,16 +61,24 @@
    }
   ],
   "title": "Editorial: Correct the safe integer rounding notes",
-  "updated_at": "2026-12-16T09:47:57Z"
+  "updated_at": "2026-12-17T03:56:24Z"
  },
  {
-  "base": "25bffa538266b6b9a1b92d5f843f9fc98c7d79e2",
+  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
   "created_at": "2026-12-16T01:03:57Z",
-  "head": "4413eaa008a1b3d911a5d293e399b949835e2785",
+  "head": "3f2e6b377fd5c26197052a650b100222e853f5e2",
   "login": "JinDX",
   "number": 4129,
   "ref": "editorial/exportentry-localname-20261215",
   "revs": [
+   {
+    "adate": "2026-12-17T11:55:34+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T11:55:34+08:00",
+    "hash": "3f2e6b377fd5c26197052a650b100222e853f5e2",
+    "parents": "4413eaa008a1b3d911a5d293e399b949835e2785 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
+    "subject": "Merge branch 'main' into editorial/exportentry-localname-20261215"
+   },
    {
     "adate": "2026-12-17T07:58:32+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -89,7 +113,7 @@
    }
   ],
   "title": "Editorial: Refer to the exporting module in ExportEntry.[[LocalName]]",
-  "updated_at": "2026-12-16T23:58:35Z"
+  "updated_at": "2026-12-17T03:55:37Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -242,26 +266,6 @@
   ],
   "title": "Editorial: Qualify the Date.prototype.toJSON note about toISOString",
   "updated_at": "2026-12-13T01:11:50Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-12-12T06:18:46Z",
-  "head": "a08bec1ab0f4ca16536219a51806b9e8432de9ec",
-  "login": "JinDX",
-  "number": 4122,
-  "ref": "editorial/encode-for-regexp-escape-description-refresh-20261122",
-  "revs": [
-   {
-    "adate": "2026-11-22T10:31:29+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-22T10:31:29+08:00",
-    "hash": "a08bec1ab0f4ca16536219a51806b9e8432de9ec",
-    "parents": "74c33d406ec1763ca9ee5ad9165571661649d6e6",
-    "subject": "Editorial: Correct the description of EncodeForRegExpEscape"
-   }
-  ],
-  "title": "Editorial: Correct the description of EncodeForRegExpEscape",
-  "updated_at": "2026-12-12T06:18:46Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -529,26 +533,6 @@
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-12-02T20:47:12Z",
-  "head": "8e35eb7eaa4d170808c1d6cb951c84d657bd7f09",
-  "login": "tc39",
-  "number": 4111,
-  "ref": "regex-bug",
-  "revs": [
-   {
-    "adate": "2026-12-02T12:46:23-08:00",
-    "author": "Jordan Harband",
-    "date": "2026-12-02T12:46:23-08:00",
-    "hash": "8e35eb7eaa4d170808c1d6cb951c84d657bd7f09",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Normative: in `fullUnicode` mode, if `lastIndex` falls mid-surrogate, grab the pair"
-   }
-  ],
-  "title": "Normative: in `fullUnicode` mode, if `lastIndex` falls mid-surrogate, grab the pair",
-  "updated_at": "2026-12-02T20:52:11Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
   "created_at": "2026-11-28T17:09:31Z",
   "head": "f74027f495d686cea927f89bfaad4e9ad306bd4c",
   "login": "gibson042",
@@ -586,66 +570,6 @@
   ],
   "title": "Editorial: Convert ParseTimeZoneOffsetString to SDO",
   "updated_at": "2026-12-16T23:22:51Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-11-26T18:23:35Z",
-  "head": "de20bbb9a512c215fc4b001c803e82a31353ce04",
-  "login": "linusg",
-  "number": 4106,
-  "ref": "null-or-undefined",
-  "revs": [
-   {
-    "adate": "2026-11-26T18:21:31Z",
-    "author": "Linus Groh",
-    "date": "2026-11-26T18:21:31Z",
-    "hash": "de20bbb9a512c215fc4b001c803e82a31353ce04",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Editorial: Consistently order undefined before null in comparisons, again"
-   }
-  ],
-  "title": "Editorial: Consistently order undefined before null in comparisons, again",
-  "updated_at": "2026-11-26T18:30:56Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-11-25T22:45:13Z",
-  "head": "aaf593ecf8b0ceb75abe3143f194bf51fd852731",
-  "login": "ptomato",
-  "number": 4104,
-  "ref": "more-time-value-mess",
-  "revs": [
-   {
-    "adate": "2026-11-25T23:41:15+01:00",
-    "author": "Philip Chimento",
-    "date": "2026-11-25T23:41:15+01:00",
-    "hash": "aaf593ecf8b0ceb75abe3143f194bf51fd852731",
-    "parents": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Editorial: Narrow argument types of TimeZoneString and ToDateString"
-   }
-  ],
-  "title": "Editorial: Narrow argument types of TimeZoneString and ToDateString",
-  "updated_at": "2026-11-25T22:49:48Z"
- },
- {
-  "base": "ffc00e2d5e089a61cedb96043a92557117489c07",
-  "created_at": "2026-11-25T00:04:13Z",
-  "head": "8e75db74d60733ce9228777b1e77d9b25b881f2c",
-  "login": "gibson042",
-  "number": 4103,
-  "ref": "gh-4101-sort-single-element-array",
-  "revs": [
-   {
-    "adate": "2026-12-16T17:10:37-08:00",
-    "author": "Richard Gibson",
-    "date": "2026-12-16T17:10:37-08:00",
-    "hash": "8e75db74d60733ce9228777b1e77d9b25b881f2c",
-    "parents": "ffc00e2d5e089a61cedb96043a92557117489c07",
-    "subject": "Normative: Ignore indexed properties when in-place sorting a length-1 array (#4103)"
-   }
-  ],
-  "title": "Normative: Ignore indexed properties when in-place sorting a length-1 array",
-  "updated_at": "2026-12-17T01:10:54Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",

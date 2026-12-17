@@ -8,6 +8,46 @@
   "subject": "Meta: bump ecmarkup to 25.2.0 (#4132)"
  },
  {
+  "adate": "2026-12-16T18:45:03-08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-16T18:45:03-08:00",
+  "hash": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
+  "parents": "9773c2a4cebdb80d47f19a3415ea612bd8b070e8",
+  "subject": "Editorial: Correct the description of EncodeForRegExpEscape (#4122)"
+ },
+ {
+  "adate": "2026-12-16T18:24:37-08:00",
+  "author": "Jordan Harband",
+  "date": "2026-12-16T18:24:37-08:00",
+  "hash": "9773c2a4cebdb80d47f19a3415ea612bd8b070e8",
+  "parents": "6059048bafb7c7fca0cae87c9a043dde53ecfc58",
+  "subject": "Normative: in `fullUnicode` mode, if `lastIndex` falls mid-surrogate, grab the pair (#4111)"
+ },
+ {
+  "adate": "2026-12-16T18:11:50-08:00",
+  "author": "Linus Groh",
+  "date": "2026-12-16T18:11:50-08:00",
+  "hash": "6059048bafb7c7fca0cae87c9a043dde53ecfc58",
+  "parents": "935bcd285af9d1557352d1f13ea9eca9662610c9",
+  "subject": "Editorial: Consistently order undefined before null in comparisons, again (#4106)"
+ },
+ {
+  "adate": "2026-12-16T18:00:48-08:00",
+  "author": "Philip Chimento",
+  "date": "2026-12-16T18:00:48-08:00",
+  "hash": "935bcd285af9d1557352d1f13ea9eca9662610c9",
+  "parents": "8e75db74d60733ce9228777b1e77d9b25b881f2c",
+  "subject": "Editorial: Narrow argument types of TimeZoneString and ToDateString (#4104)"
+ },
+ {
+  "adate": "2026-12-16T17:10:37-08:00",
+  "author": "Richard Gibson",
+  "date": "2026-12-16T17:10:37-08:00",
+  "hash": "8e75db74d60733ce9228777b1e77d9b25b881f2c",
+  "parents": "ffc00e2d5e089a61cedb96043a92557117489c07",
+  "subject": "Normative: Ignore indexed properties when in-place sorting a length-1 array (#4103)"
+ },
+ {
   "adate": "2026-12-16T16:52:57-08:00",
   "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
   "date": "2026-12-16T16:52:57-08:00",
