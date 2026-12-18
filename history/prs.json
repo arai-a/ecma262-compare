@@ -1,6 +1,46 @@
 [
  {
   "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
+  "created_at": "2026-12-18T07:02:34Z",
+  "head": "96ce9909e3dfc706c7986736190c9e65cb5cdfac",
+  "login": "JinDX",
+  "number": 4137,
+  "ref": "fix-reference-extensible-parameter-20261218",
+  "revs": [
+   {
+    "adate": "2026-12-18T13:36:43+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T13:36:43+08:00",
+    "hash": "96ce9909e3dfc706c7986736190c9e65cb5cdfac",
+    "parents": "448ad87fe4ba07287d18e56065ba27408385ed35",
+    "subject": "Editorial: Refer to the extensible parameter in ValidateAndApplyPropertyDescriptor"
+   }
+  ],
+  "title": "Editorial: Refer to the extensible parameter in ValidateAndApplyPropertyDescriptor",
+  "updated_at": "2026-12-18T07:02:34Z"
+ },
+ {
+  "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
+  "created_at": "2026-12-18T07:01:48Z",
+  "head": "4f1eeb32a2f39585d5c762f5cbc34be288459a18",
+  "login": "JinDX",
+  "number": 4136,
+  "ref": "fix-index-regexp-exec-examples-20261218",
+  "revs": [
+   {
+    "adate": "2026-12-18T13:36:07+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T13:36:07+08:00",
+    "hash": "4f1eeb32a2f39585d5c762f5cbc34be288459a18",
+    "parents": "448ad87fe4ba07287d18e56065ba27408385ed35",
+    "subject": "Editorial: Read the matched string in three RegExp exec examples"
+   }
+  ],
+  "title": "Editorial: Read the matched string in three RegExp exec examples",
+  "updated_at": "2026-12-18T07:01:48Z"
+ },
+ {
+  "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
   "created_at": "2026-12-17T20:34:58Z",
   "head": "6aea06684f606cd766a44f02b4da4d7c3ed51163",
   "login": "ptomato",
