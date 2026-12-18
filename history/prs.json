@@ -794,11 +794,19 @@
  {
   "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
   "created_at": "2026-12-12T06:19:07Z",
-  "head": "50a1526c0e61ec23aaf47dc11543ff89c39f4a9c",
+  "head": "95bb013d74b38981ea35c01d1501bb42ebd98c8a",
   "login": "JinDX",
   "number": 4123,
   "ref": "editorial/date-tojson-toisostring-note-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-18T09:11:36+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T09:11:36+08:00",
+    "hash": "95bb013d74b38981ea35c01d1501bb42ebd98c8a",
+    "parents": "50a1526c0e61ec23aaf47dc11543ff89c39f4a9c",
+    "subject": "Editorial: Qualify the Date.prototype.toJSON note about toISOString"
+   },
    {
     "adate": "2026-12-17T17:34:29+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -825,7 +833,7 @@
    }
   ],
   "title": "Editorial: Qualify the Date.prototype.toJSON note about toISOString",
-  "updated_at": "2026-12-17T09:34:38Z"
+  "updated_at": "2026-12-18T01:36:16Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
@@ -1450,11 +1458,19 @@
  {
   "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
   "created_at": "2026-11-12T10:49:59Z",
-  "head": "abcbbbc633deb10fc1b8922617f5381e7213500a",
+  "head": "05017b3ce4b3697dc5e2a53fe38c1fcc73cc357d",
   "login": "JinDX",
   "number": 4080,
   "ref": "editorial/constructor-prototype-object-fallback",
   "revs": [
+   {
+    "adate": "2026-12-18T09:11:38+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T09:11:38+08:00",
+    "hash": "05017b3ce4b3697dc5e2a53fe38c1fcc73cc357d",
+    "parents": "abcbbbc633deb10fc1b8922617f5381e7213500a",
+    "subject": "Editorial: Clarify when constructor prototype values are used"
+   },
    {
     "adate": "2026-12-17T17:34:50+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -1489,7 +1505,7 @@
    }
   ],
   "title": "Editorial: Clarify when constructor prototype values are used",
-  "updated_at": "2026-12-17T09:35:00Z"
+  "updated_at": "2026-12-18T01:35:44Z"
  },
  {
   "base": "828d35d00f8584c4a0fbcac7742b57c7b959c3f3",
