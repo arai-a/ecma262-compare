@@ -50,11 +50,19 @@
  {
   "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
   "created_at": "2026-12-18T07:01:48Z",
-  "head": "4f1eeb32a2f39585d5c762f5cbc34be288459a18",
+  "head": "4e329244ee1088502990c4138d390fa922b1448e",
   "login": "JinDX",
   "number": 4136,
   "ref": "fix-index-regexp-exec-examples-20261218",
   "revs": [
+   {
+    "adate": "2026-12-19T10:50:52+08:00",
+    "author": "JinDX",
+    "date": "2026-12-19T10:50:52+08:00",
+    "hash": "4e329244ee1088502990c4138d390fa922b1448e",
+    "parents": "4f1eeb32a2f39585d5c762f5cbc34be288459a18",
+    "subject": "Editorial: Use full RegExp exec results in examples"
+   },
    {
     "adate": "2026-12-18T13:36:07+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -65,7 +73,7 @@
    }
   ],
   "title": "Editorial: Read the matched string in three RegExp exec examples",
-  "updated_at": "2026-12-18T07:01:48Z"
+  "updated_at": "2026-12-19T02:51:28Z"
  },
  {
   "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
