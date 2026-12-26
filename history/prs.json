@@ -1,5 +1,65 @@
 [
  {
+  "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+  "created_at": "2026-12-26T08:03:23Z",
+  "head": "7d20ff6029f880452a485ee99eae47009cdc5e12",
+  "login": "JinDX",
+  "number": 4142,
+  "ref": "fix/ecma262-string-search-clamped-position",
+  "revs": [
+   {
+    "adate": "2026-12-26T09:47:46+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-26T09:47:46+08:00",
+    "hash": "7d20ff6029f880452a485ee99eae47009cdc5e12",
+    "parents": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+    "subject": "Editorial: Account for clamped positions in the string search notes"
+   }
+  ],
+  "title": "Editorial: Account for clamped positions in the string search notes",
+  "updated_at": "2026-12-26T08:30:16Z"
+ },
+ {
+  "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+  "created_at": "2026-12-26T08:03:18Z",
+  "head": "320f1beed1948d81d3e7035b78a9ea2948bece1d",
+  "login": "JinDX",
+  "number": 4141,
+  "ref": "fix/ecma262-promise-race-resolved-values",
+  "revs": [
+   {
+    "adate": "2026-12-26T09:50:30+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-26T09:50:30+08:00",
+    "hash": "320f1beed1948d81d3e7035b78a9ea2948bece1d",
+    "parents": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+    "subject": "Editorial: Refer to resolved inputs in the Promise.race note"
+   }
+  ],
+  "title": "Editorial: Refer to resolved inputs in the Promise.race note",
+  "updated_at": "2026-12-26T08:29:55Z"
+ },
+ {
+  "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+  "created_at": "2026-12-26T08:03:05Z",
+  "head": "ff981a8b8d97cb84bafba522b0059c120eb0f48e",
+  "login": "JinDX",
+  "number": 4140,
+  "ref": "fix/ecma262-hasinstance-js-example",
+  "revs": [
+   {
+    "adate": "2026-12-26T09:47:06+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-26T09:47:06+08:00",
+    "hash": "ff981a8b8d97cb84bafba522b0059c120eb0f48e",
+    "parents": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+    "subject": "Editorial: Use JavaScript syntax in the Symbol.hasInstance example"
+   }
+  ],
+  "title": "Editorial: Use JavaScript syntax in the Symbol.hasInstance example",
+  "updated_at": "2026-12-26T08:29:16Z"
+ },
+ {
   "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
   "created_at": "2026-12-20T17:11:39Z",
   "head": "64a74d0d8bfbbdf215ca24d37b879514958f8aad",
@@ -70,26 +130,6 @@
   ],
   "title": "Editorial: Simplify Number::multiply and Number::divide",
   "updated_at": "2026-12-18T15:36:32Z"
- },
- {
-  "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
-  "created_at": "2026-12-18T07:02:34Z",
-  "head": "96ce9909e3dfc706c7986736190c9e65cb5cdfac",
-  "login": "JinDX",
-  "number": 4137,
-  "ref": "fix-reference-extensible-parameter-20261218",
-  "revs": [
-   {
-    "adate": "2026-12-18T13:36:43+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-18T13:36:43+08:00",
-    "hash": "96ce9909e3dfc706c7986736190c9e65cb5cdfac",
-    "parents": "448ad87fe4ba07287d18e56065ba27408385ed35",
-    "subject": "Editorial: Refer to the extensible parameter in ValidateAndApplyPropertyDescriptor"
-   }
-  ],
-  "title": "Editorial: Refer to the extensible parameter in ValidateAndApplyPropertyDescriptor",
-  "updated_at": "2026-12-18T07:02:34Z"
  },
  {
   "base": "448ad87fe4ba07287d18e56065ba27408385ed35",
@@ -1240,42 +1280,6 @@
   "updated_at": "2026-11-24T10:52:16Z"
  },
  {
-  "base": "2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-  "created_at": "2026-11-22T02:59:10Z",
-  "head": "b3214ec8d1f4be902815da8225c11f37cdff3612",
-  "login": "JinDX",
-  "number": 4100,
-  "ref": "editorial/disposeresources-nullish-async-stack-refresh-20261122",
-  "revs": [
-   {
-    "adate": "2026-12-17T17:34:29+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-17T17:34:29+08:00",
-    "hash": "b3214ec8d1f4be902815da8225c11f37cdff3612",
-    "parents": "50ab6f27d820988bc5e18053442609026412c347 2f8fdf7b0eecc3c33e470428d1c92b14521e6e60",
-    "subject": "Merge tc39/ecma262's main into editorial/disposeresources-nullish-async-stack-refresh-20261122"
-   },
-   {
-    "adate": "2026-11-27T09:01:46+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-27T09:01:46+08:00",
-    "hash": "50ab6f27d820988bc5e18053442609026412c347",
-    "parents": "c2529d07b5f884442e3785e5848eb7875665c0e2",
-    "subject": "Editorial: Use the conventional order for undefined and null"
-   },
-   {
-    "adate": "2026-11-22T10:29:56+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-22T10:29:56+08:00",
-    "hash": "c2529d07b5f884442e3785e5848eb7875665c0e2",
-    "parents": "74c33d406ec1763ca9ee5ad9165571661649d6e6",
-    "subject": "Editorial: Mention AsyncDisposableStack in the DisposeResources note"
-   }
-  ],
-  "title": "Editorial: Mention AsyncDisposableStack in the DisposeResources note",
-  "updated_at": "2026-12-17T09:34:42Z"
- },
- {
   "base": "74c33d406ec1763ca9ee5ad9165571661649d6e6",
   "created_at": "2026-11-19T23:19:44Z",
   "head": "ef28c95af62bd152a47dd7e4a0dce892152af77d",
@@ -1474,42 +1478,6 @@
   ],
   "title": "Normative: Add text modules",
   "updated_at": "2026-12-01T20:11:53Z"
- },
- {
-  "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-  "created_at": "2026-11-18T13:10:11Z",
-  "head": "4c37658a8a1cc5321e8a406ee2248a1af08a2537",
-  "login": "eemeli",
-  "number": 4087,
-  "ref": "substr",
-  "revs": [
-   {
-    "adate": "2026-12-01T18:51:49+02:00",
-    "author": "Eemeli Aro",
-    "date": "2026-12-01T18:51:49+02:00",
-    "hash": "4c37658a8a1cc5321e8a406ee2248a1af08a2537",
-    "parents": "af2eb140265fa756f755d8bad6575b420858ab96",
-    "subject": "Mark String.prototype.substr as legacy"
-   },
-   {
-    "adate": "2026-12-01T18:46:05+02:00",
-    "author": "Eemeli Aro",
-    "date": "2026-12-01T18:46:05+02:00",
-    "hash": "af2eb140265fa756f755d8bad6575b420858ab96",
-    "parents": "abea46f4b3a2ef76982a8cda76ce8a6926acdcb7 7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
-    "subject": "Merge branch 'main' into substr"
-   },
-   {
-    "adate": "2026-11-18T14:44:33+02:00",
-    "author": "Eemeli Aro",
-    "date": "2026-11-18T14:44:33+02:00",
-    "hash": "abea46f4b3a2ef76982a8cda76ce8a6926acdcb7",
-    "parents": "b1eaed82fc5e8a511c5b2007f194b16c8f7e5ea6",
-    "subject": "Normative: Un-Annex-B String.prototype.substr"
-   }
-  ],
-  "title": "Normative: Un-Annex-B String.prototype.substr",
-  "updated_at": "2026-12-01T20:13:33Z"
  },
  {
   "base": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
