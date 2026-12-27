@@ -2,11 +2,19 @@
  {
   "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
   "created_at": "2026-12-26T08:03:23Z",
-  "head": "7d20ff6029f880452a485ee99eae47009cdc5e12",
+  "head": "35add6e1a2694011f29aa63f382c3719344962f1",
   "login": "JinDX",
   "number": 4142,
   "ref": "fix/ecma262-string-search-clamped-position",
   "revs": [
+   {
+    "adate": "2026-12-27T09:16:54+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-27T09:16:54+08:00",
+    "hash": "35add6e1a2694011f29aa63f382c3719344962f1",
+    "parents": "7d20ff6029f880452a485ee99eae47009cdc5e12",
+    "subject": "Editorial: Move the lastIndexOf note after the algorithm"
+   },
    {
     "adate": "2026-12-26T09:47:46+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -17,7 +25,7 @@
    }
   ],
   "title": "Editorial: Account for clamped positions in the string search notes",
-  "updated_at": "2026-12-26T08:30:16Z"
+  "updated_at": "2026-12-27T01:22:12Z"
  },
  {
   "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
