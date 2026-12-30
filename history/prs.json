@@ -1,6 +1,26 @@
 [
  {
   "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+  "created_at": "2026-12-30T01:10:48Z",
+  "head": "f83a97b5ddb1bfe7e37c985559ce01a3b71dbf2f",
+  "login": "bakkot",
+  "number": 4143,
+  "ref": "fix-function-private",
+  "revs": [
+   {
+    "adate": "2026-12-29T17:00:16-08:00",
+    "author": "Kevin Gibbons",
+    "date": "2026-12-29T17:00:16-08:00",
+    "hash": "f83a97b5ddb1bfe7e37c985559ce01a3b71dbf2f",
+    "parents": "db75a09a00ea648ad4e66657162e7b43f21922f8",
+    "subject": "Normative: forbid unbound private fields in `new Function`"
+   }
+  ],
+  "title": "Normative: forbid unbound private fields in `new Function`",
+  "updated_at": "2026-12-30T01:18:42Z"
+ },
+ {
+  "base": "db75a09a00ea648ad4e66657162e7b43f21922f8",
   "created_at": "2026-12-26T08:03:23Z",
   "head": "35add6e1a2694011f29aa63f382c3719344962f1",
   "login": "JinDX",
